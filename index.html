@@ -53,6 +53,9 @@ label.ck{display:flex;gap:10px;align-items:flex-start;padding:7px 0}label.ck inp
 .net{max-width:560px;margin:10px auto}.net text{font-size:14px}.net .b{font-weight:700}.net .up{font-weight:700;fill:var(--acc)}.net .v{font-size:12.5px}
 .net .ed{stroke:var(--mut);stroke-width:1.4}.net .ed.on{stroke:var(--s2);stroke-width:2.6}.net .bs{stroke-dasharray:4 4;stroke-opacity:.5}.net .bx{fill:var(--card)}.net .ar{fill:var(--mut)}
 .net .nd{fill:var(--soft);stroke:var(--mut);stroke-width:1.5}.net .in{fill:var(--goodbg)}.net .ou{fill:var(--t2)}.net .on{stroke:var(--s1);stroke-width:3}.net .bi{stroke-dasharray:3 3}
+.law{background:var(--accbg);border-radius:10px;padding:8px 14px 10px;margin:10px 0}.law .f{background:none;padding:2px 0;margin:0}.law p{margin:2px 0 0}.lh{font-size:14px;color:var(--acc)}.subs{margin:8px 0}.subs .lh{color:var(--mut)}.subs .f{margin:2px 0}
+h3.it{font-size:21px;margin-top:30px;padding-top:12px;border-top:2px solid var(--line)}
+.lawc .law{margin-bottom:0}.lawc h3{margin-top:0}.lawc .see{margin:4px 0}.lawc svg{margin:8px auto;max-width:560px}.lawc svg.mini{max-width:360px}.g2>.wide{grid-column:1/-1}#sum h2{scroll-margin-top:70px}
 table.n.mx{min-width:0}table.mx td,table.mx th{min-width:38px;padding:5px 7px}
 .cvg{display:flex;flex-wrap:wrap;gap:14px 26px;direction:ltr;align-items:flex-start;margin:10px 0}.cvg table{margin-top:6px}td.win{background:var(--t2);font-weight:700}td button{border:0;background:none;padding:2px 6px;min-width:34px;font:inherit}td button:hover{background:var(--soft)}
 .gl{min-width:84px}.btn:disabled{opacity:.5;cursor:default}
@@ -567,19 +570,16 @@ table.n.mx{min-width:0}table.mx td,table.mx th{min-width:38px;padding:5px 7px}
 <div class="score noprint"><button class="btn p" id="exstart">ابدأ (90 دقيقة)</button><b id="exclock" class="lt"></b><button class="btn" id="exsub">سلّم وصحح</button><span id="exres" aria-live="polite"></span></div>
 <h2>Part 1: Choose the correct answer</h2><div id="exq"></div>
 <h2>Part 2: Problems</h2><div id="exp"></div>
-</section><section class="view" id="sum" role="tabpanel"><h1>ورقة المراجعة الأخيرة</h1>
-<div class="g2">
-<div class="card"><h3>المسافات</h3><div class="f">Euclidean = √ Σ(a − b)²<br>Manhattan = Σ|a − b|<br>Hamming = عدد الخانات المختلفة<br>Min-Max = (X − Min) / (Max − Min)</div></div>
-<div class="card"><h3>التقييم</h3><div class="f">Accuracy = (TP + TN) / Total<br>Precision = TP / (TP + FP)<br>Recall = TP / (TP + FN)<br>F1 = 2PR / (P + R)<br>Macro-F1 = متوسط F1</div></div>
-<div class="card"><h3>Linear Regression</h3><div class="f">ŷ = θ₀ + θ₁x , &nbsp; e = ŷ − y<br>J = Σe² / 2m<br>θ₀ := θ₀ − (α/m) Σe<br>θ₁ := θ₁ − (α/m) Σ(e·x)</div></div>
-<div class="card"><h3>Logistic Regression</h3><div class="f">h = 1 / (1 + e<sup>−z</sup>) , &nbsp; z = θᵀx<br>y = 1: cost = −ln(h)<br>y = 0: cost = −ln(1 − h)<br>J = Σcost / m<br>θⱼ := θⱼ − (α/m) Σ(h − y)xⱼ</div></div>
-<div class="card"><h3>Clustering</h3><div class="f">centroid = mean of its points<br>WCSS = Σ ‖x − centroid‖²<br>s = (b − a) / max(a, b)<br>single = min , complete = max</div></div>
-<div class="card"><h3>Perceptron</h3><div class="f">Net = w₀ + w₁x₁ + w₂x₂<br>w := w + η (y − y′) x</div></div>
-<div class="card"><h3>Backpropagation</h3><div class="f">E = Σ ½(o − t)²<br>δ<sub>o</sub> = (o − t) o (1 − o)<br>δ<sub>h</sub> = (Σ w δ<sub>o</sub>) h (1 − h)<br>w := w − η δ<sub>dest</sub> × out<sub>source</sub></div></div>
-<div class="card"><h3>CNN</h3><div class="f">Conv = (N + 2P − F)/S + 1<br>Pool = (N − F)/S + 1<br>Params = (F·F·D + 1) × filters<br>Flatten = W × H × depth</div></div>
-<div class="card"><h3>KNN في سطرين</h3><p>احسب المسافات، رتب، خد أقرب K، صوّت.</p><p>K صغيرة: overfitting. K كبيرة: smoother، وممكن underfitting. K فردية: مفيش تعادل.</p></div>
-</div>
-<h2>لو شفت كذا، يبقى كذا</h2>
+</section><section class="view" id="sum" role="tabpanel"><h1>ورقة المراجعة: كل القوانين</h1>
+<p>كل قانون ومعاه العلامة اللي تعرفك إنه هو المطلوب. ابدأ بالرسومات وشكل السؤال، وبعدها راجع قوانين كل محاضرة. محاضرة 1 نظري ومفيهاش قوانين.</p>
+<div class="row" id="lawnav"></div>
+<h2 id="lawh1">شفت الرسمة دي؟ اكتب القوانين دي</h2>
+<div class="g2" id="lawseen"></div>
+<h2 id="lawh2">مفيش رسمة؟ بص على شكل السؤال</h2>
+<div class="tw"><table><thead><tr><th>اللي موجود في السؤال</th><th>المسألة</th><th>أول قانون تكتبه</th></tr></thead><tbody id="lawask"></tbody></table></div>
+<div class="trap"><b>أكتر 3 مسائل شبه بعض</b><p>التلاتة فيهم أوزان وتحديث. الفرق في الناتج وفي الإشارة:</p><p>• Linear: <bdi dir="ltr">y</bdi> رقم عادي، والخطأ <bdi dir="ltr">ŷ − y</bdi>، والتحديث بالناقص.</p><p>• Logistic: <bdi dir="ltr">y</bdi> بـ 0 أو 1 ومعاها <bdi dir="ltr">α</bdi>، والخطأ <bdi dir="ltr">h − y</bdi>، والتحديث بالناقص.</p><p>• Perceptron: مكتوب <bdi dir="ltr">f(Net)</bdi> و<bdi dir="ltr">η</bdi>، والخطأ <bdi dir="ltr">y − y′</bdi>، والتحديث <b>بالزائد</b>.</p></div>
+<div id="lawall"></div>
+<h2 id="lawh3">كلمات السؤال النظري: لو شفت كذا، يبقى كذا</h2>
 <div class="tw"><table><thead><tr><th>الكلمة في السؤال</th><th>الإجابة</th></tr></thead><tbody class="lt">
 <tr><td>labeled data</td><td>Supervised</td></tr><tr><td>unlabeled, discover structure, group similar</td><td>Unsupervised / Clustering</td></tr><tr><td>environment, feedback loop</td><td>Reinforcement</td></tr><tr><td>continuous output, "how many"</td><td>Regression</td></tr><tr><td>whether or not, category</td><td>Classification</td></tr><tr><td>uncommon, unusual items</td><td>Anomaly detection</td></tr><tr><td>stores training data, no real training</td><td>Lazy learner (KNN)</td></tr><tr><td>missing values, duplicates, noise</td><td>Data cleaning</td></tr><tr><td>encoding, standardization</td><td>Data transformation</td></tr><tr><td>High train, low test</td><td>Overfitting</td></tr><tr><td>Low train, low test</td><td>Underfitting</td></tr><tr><td>imbalanced classes</td><td>Not accuracy; use P, R, F1</td></tr><tr><td>missing a sick patient is worse</td><td>FN → Recall</td></tr><tr><td>losing a good email is worse</td><td>FP → Precision</td></tr><tr><td>harmonic mean</td><td>F1</td></tr><tr><td>cost increases every iteration</td><td>Decrease α</td></tr><tr><td>very slow convergence</td><td>α too small</td></tr><tr><td>update after each example</td><td>SGD</td></tr><tr><td>update after all examples</td><td>Batch / Vanilla GD</td></tr><tr><td>most common in deep learning</td><td>Mini-batch</td></tr><tr><td>one pass over the dataset</td><td>Epoch</td></tr><tr><td>probability between 0 and 1</td><td>Sigmoid / Logistic regression</td></tr><tr><td>MSE + sigmoid</td><td>Non-convex → use log-loss</td></tr><tr><td>one classifier per class, pick the max</td><td>One-vs-all</td></tr><tr><td>similar inside, different between</td><td>High intra, low inter</td></tr><tr><td>gives more weight to outliers</td><td>Squared Euclidean</td></tr><tr><td>inertia, bend in the curve</td><td>WCSS / Elbow method</td></tr><tr><td>silhouette near 0</td><td>On the boundary</td></tr><tr><td>tree of merges</td><td>Dendrogram</td></tr><tr><td>bottom-up / top-down</td><td>Agglomerative / Divisive</td></tr><tr><td>cannot solve XOR</td><td>Single layer perceptron</td></tr><tr><td>learn non-linear patterns</td><td>Activation function</td></tr><tr><td>chain rule, error goes backward</td><td>Backpropagation</td></tr><tr><td>images, grid-like data</td><td>CNN</td></tr><tr><td>sequential data, loops</td><td>RNN</td></tr><tr><td>vanishing gradient fix</td><td>LSTM / GRU</td></tr><tr><td>generator vs discriminator</td><td>GAN</td></tr><tr><td>compress and reconstruct</td><td>Autoencoder</td></tr><tr><td>self-attention, GPT, BERT</td><td>Transformer</td></tr><tr><td>keeps the image size</td><td>Zero padding</td></tr><tr><td>no parameters, smaller map</td><td>Pooling</td></tr></tbody></table></div>
 <h2>قبل ما تسلّم الورقة</h2>
@@ -594,33 +594,13 @@ const tbl=(head,rows,o={})=>`<div class="tw"><table class="n"><thead><tr>${head.
 function distances(rows,q,metric){return rows.map((r,i)=>{const df=r.x.map((v,j)=>metric=='hamming'?(v===q[j]?0:1):v-q[j]);
  const d=metric=='euclidean'?Math.sqrt(df.reduce((a,b)=>a+b*b,0)):df.reduce((a,b)=>a+Math.abs(b),0);return{i,r,df,d}})}
 function vote(sorted,k){const c={};sorted.slice(0,k).forEach(s=>c[s.r.c]=(c[s.r.c]||0)+1);const e=Object.entries(c).sort((a,b)=>b[1]-a[1]);return{c,win:e[0][0],tie:e[1]&&e[1][1]==e[0][1],txt:e.map(([a,b])=>`${a}: ${b}`).join(' , ')}}
-function solveKNN({rows,q,ks,metric='euclidean',cols}){
- const D=distances(rows,q,metric),S=[...D].sort((a,b)=>a.d-b.d||a.i-b.i),rank={};S.forEach((s,i)=>rank[s.i]=i+1);const K=Math.max(...ks);
- const work=s=>metric=='hamming'?s.df.join(' + ')+' = <b>'+s.d+'</b>':metric=='euclidean'?`√(${s.df.map(v=>par(+v.toFixed(5))+'²').join(' + ')}) = √${fmt(s.d*s.d)} = <b>${fmt(s.d,3)}</b>`:s.df.map(v=>'|'+fmt(v)+'|').join(' + ')+' = <b>'+fmt(s.d)+'</b>';
- const v=x=>typeof x=='number'?fmt(x):x;
- return `<h3>1) احسب المسافة لكل صف</h3>`+tbl([...cols,'Class','Distance','Rank'],D.map(s=>[...s.r.x.map(v),s.r.c,work(s),rank[s.i]]),{hit:i=>rank[i]<=K})+
- `<h3>2) رتّب وخد أقرب K</h3>`+ks.map(k=>{const w=vote(S,k);return F(`K = ${k} → { ${S.slice(0,k).map(s=>`${s.r.c} (${fmt(s.d,3)})`).join(' , ')} }`,`Votes → ${w.txt}`,`<b>Prediction = ${w.win}</b>`)}).join('')}
 function cmCalc(a){const P=a.TP+a.FP?a.TP/(a.TP+a.FP):0,R=a.TP+a.FN?a.TP/(a.TP+a.FN):0,n=a.TP+a.FP+a.FN+a.TN;return{n,A:(a.TP+a.TN)/n,P,R,F:P+R?2*P*R/(P+R):0}}
-function solveCM(a){const c=cmCalc(a);return F(`TP = ${a.TP} , FP = ${a.FP} , FN = ${a.FN} , TN = ${a.TN} , Total = ${c.n}`)+
- F(`Accuracy = ${fr('TP + TN','Total')} = ${fr(`${a.TP} + ${a.TN}`,c.n)} = ${fr(a.TP+a.TN,c.n)} = <b>${fmt(c.A)}</b>`,`Precision = ${fr('TP','TP + FP')} = ${fr(a.TP,`${a.TP} + ${a.FP}`)} = ${fr(a.TP,a.TP+a.FP)} = <b>${fmt(c.P)}</b>`,`Recall = ${fr('TP','TP + FN')} = ${fr(a.TP,`${a.TP} + ${a.FN}`)} = ${fr(a.TP,a.TP+a.FN)} = <b>${fmt(c.R)}</b>`,`F1 = ${fr('2 × P × R','P + R')} = ${fr(`2 × ${fmt(c.P)} × ${fmt(c.R)}`,`${fmt(c.P)} + ${fmt(c.R)}`)} = <b>${fmt(c.F)}</b>`)}
 function macro(M){const n=M.length,col=j=>M.reduce((a,r)=>a+r[j],0),row=i=>M[i].reduce((a,b)=>a+b,0),t=M.flat().reduce((a,b)=>a+b,0);
  const per=M.map((r,i)=>{const P=col(i)?r[i]/col(i):0,R=row(i)?r[i]/row(i):0;return{P,R,F:P+R?2*P*R/(P+R):0,c:col(i),r:row(i),d:r[i]}});
  return{per,acc:M.reduce((a,r,i)=>a+r[i],0)/t,t,mf:per.reduce((a,p)=>a+p.F,0)/n}}
-function solveMacro(M,N){const m=macro(M);return tbl(['Class','P = القطر ÷ مجموع العمود','R = القطر ÷ مجموع الصف','F1'],m.per.map((p,i)=>[N[i],`${p.d}/${p.c} = ${fmt(p.P,3)}`,`${p.d}/${p.r} = ${fmt(p.R,3)}`,fmt(p.F,3)]))+
- F(`Accuracy = ${fr(M.map((r,i)=>r[i]).join(' + '),m.t)} = <b>${fmt(m.acc,3)}</b>`,`Macro-F1 = ${fr(m.per.map(p=>fmt(p.F,3)).join(' + '),M.length)} = <b>${fmt(m.mf,3)}</b>`)}
 function gdStep(X,y,th,a){const m=y.length,h=X.map(r=>r.reduce((s,v,j)=>s+v*th[j],0)),e=h.map((v,i)=>v-y[i]),sq=e.map(v=>v*v),SS=sq.reduce((a,b)=>a+b,0),g=th.map((_,j)=>e.reduce((s,v,i)=>s+v*X[i][j],0));
  return{m,h,e,sq,SS,J:SS/(2*m),g,nt:th.map((t,j)=>t-a/m*g[j])}}
 const design=x=>x.map(r=>[1,...(Array.isArray(r)?r:[r])]);
-function solveGD({x,y,th,a,iters=1,names,finalJ}){const X=design(x),n=th.length-1;names=names||(n==1?['x']:Array.from({length:n},(_,i)=>'x'+'₁₂₃₄'[i]));let o='',sb='₀₁₂₃₄',Js=[];
- for(let k=1;k<=iters;k++){const s=gdStep(X,y,th,a);Js.push(s.J);
-  o+=`<h3>Iteration ${k}</h3>`+F(`h(x) = ${th.map((t,j)=>(j?'+ ':'')+par(t)+(j?names[j-1]:'')).join(' ')}`)+
-  tbl([...names,'y','ŷ = h(x)','e = ŷ − y','e²',...names.map(v=>'e × '+v)],[...X.map((r,i)=>[...r.slice(1).map(v=>fmt(v)),fmt(y[i]),fmt(s.h[i],5),fmt(s.e[i],5),fmt(s.sq[i]),...r.slice(1).map(v=>fmt(s.e[i]*v,4))]),[...names.map((_,i)=>i?'':'Σ'),'','',fmt(s.g[0],5),fmt(s.SS),...s.g.slice(1).map(v=>fmt(v,4))]],{tot:1})+
-  F(`J(θ) = ${fr('1','2m')} Σe² = ${fr(fmt(s.SS),`2 × ${s.m}`)} = <b>${fmt(s.J)}</b>`)+
-  F(...th.map((t,j)=>`θ${sb[j]} = ${par(t)} − ${fr(a,s.m)} × (${fmt(s.g[j],4)}) = <b>${fmt(s.nt[j],5)}</b>`));th=s.nt}
- if(finalJ){const s=gdStep(X,y,th,a);Js.push(s.J);o+=`<h3>الـ cost بعد آخر تحديث</h3>`+F(`ŷ = { ${s.h.map(v=>fmt(v)).join(' , ')} }`,`J = ${fr(fmt(s.SS),2*s.m)} = <b>${fmt(s.J)}</b>`,`${Js.map(v=>fmt(v)).join('  →  ')}`)}
- return o}
-function solveCost(x,y,th,label){const s=gdStep(design(x),y,th,0);return `<h3 class="lt">${label}</h3>`+tbl(['x','y','ŷ','e = ŷ − y','e²'],[...x.map((v,i)=>[fmt(v),fmt(y[i]),fmt(s.h[i]),fmt(s.e[i]),fmt(s.sq[i])]),['Σ','','','',fmt(s.SS)]],{tot:1})+F(`J = ${fr(fmt(s.SS),`2 × ${s.m}`)} = <b>${fmt(s.J)}</b>`)}
-
 // network drawings used in questions and solutions, in the style of lecture 9 and Sheet 4.
 // Colours come from CSS classes, so a drawing follows the light / dark button after it is made.
 const dT=(x,y,t,c='',a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" class="${c}">${t}</text>`;
@@ -655,38 +635,18 @@ const pt=(p,d=4)=>p.length==1?fmt(p[0],d):`(${p.map(v=>fmt(v,d)).join(', ')})`;
 // ---------- logistic regression (log = ln)
 function lgStep(X,y,th,a){const m=y.length,z=X.map(r=>sum(r.map((v,j)=>v*th[j]))),h=z.map(sig),c=h.map((p,i)=>-Math.log(y[i]?p:1-p)),S=sum(c),e=h.map((v,i)=>v-y[i]),g=th.map((_,j)=>sum(e.map((v,i)=>v*X[i][j])));
  return{m,z,h,c,S,J:S/m,e,g,nt:th.map((t,j)=>t-a/m*g[j])}}
-function solveLogit({x,y,th,a,iters=1,finalJ}){const X=design(x),N=xn(th.length-1),Js=[];let o='';
- for(let k=1;k<=iters;k++){const s=lgStep(X,y,th,a);Js.push(s.J);
-  o+=`<h3>Iteration ${k}</h3>`+F(`z = ${th.map((t,j)=>(j?'+ ':'')+par(t)+(j?N[j-1]:'')).join(' ')}`)+
-  tbl([...N,'y','z','h = g(z)','cost','e = h − y',...N.map(v=>'e × '+v)],[...X.map((r,i)=>[...r.slice(1).map(v=>fmt(v)),y[i],fmt(s.z[i]),fmt(s.h[i]),`${y[i]?'−ln(h)':'−ln(1−h)'} = ${fmt(s.c[i])}`,fmt(s.e[i]),...r.slice(1).map(v=>fmt(s.e[i]*v))]),['Σ',...N.slice(1).map(()=>''),'','','',fmt(s.S),fmt(s.g[0]),...s.g.slice(1).map(v=>fmt(v))]],{tot:1})+
-  F(`J(θ) = ${fr('Σ cost','m')} = ${fr(fmt(s.S),s.m)} = <b>${fmt(s.J)}</b>`)+
-  F(...th.map((t,j)=>`θ${SB[j]} = ${par(t)} − ${fr(a,s.m)} × (${fmt(s.g[j])}) = <b>${fmt(s.nt[j],5)}</b>`));th=s.nt}
- if(finalJ){const s=lgStep(X,y,th,a);Js.push(s.J);o+=`<h3>الـ cost بعد آخر تحديث</h3>`+F(`z = { ${s.z.map(v=>fmt(v)).join(' , ')} }`,`h = { ${s.h.map(v=>fmt(v)).join(' , ')} }`,`J = ${fr(fmt(s.S),s.m)} = <b>${fmt(s.J)}</b>`,Js.map(v=>fmt(v)).join('  →  '))}
- return o}
-function solvePred(th,x,names){const z=sum([1,...x].map((v,j)=>v*th[j])),h=sig(z);return F(`z = ${par(th[0])} ${x.map((v,j)=>`+ ${par(th[j+1])} × ${par(v)}`).join(' ')} = <b>${fmt(z)}</b>`,`h = ${fr('1',`1 + e<sup>${fmt(-z)}</sup>`)} = <b>${fmt(h)}</b>`,`${fmt(h)} ${h>=.5?'≥':'&lt;'} 0.5 → <b>${names?names[h>=.5?1:0]:'y = '+(h>=.5?1:0)}</b>`)}
 // ---------- K-means
 const eu=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i])),mh=(a,b)=>sum(a.map((v,i)=>Math.abs(v-b[i])));
 function kmRun(P,C,max=30){const it=[];let old=null;for(let k=0;k<max;k++){const D=P.map(p=>C.map(c=>eu(p,c))),l=D.map(r=>r.indexOf(Math.min(...r))),same=!!old&&l.every((v,i)=>v==old[i]),nc=C.map((c,j)=>{const g=P.filter((_,i)=>l[i]==j);return g.length?c.map((_,d)=>mean(g.map(p=>p[d]))):c});
  it.push({C,D,l,nc,same,moved:old?l.map((v,i)=>v!=old[i]?i:-1).filter(i=>i>=0):null});if(same)break;old=l;C=nc}return it}
 const wcss=(P,l,C)=>sum(P.map((p,i)=>eu(p,C[l[i]])**2));
 const meanTxt=g=>g[0].map((_,d)=>fr(g.map(p=>fmt(p[d])).join(' + '),g.length)).join(' , ');
-function solveKM({P,N,C,iters=30,w=true}){const R=kmRun(P,C,iters),K=C.length,dim=['X','Y'];let o='';
- R.forEach((s,k)=>{o+=`<h3>Iteration ${k+1}</h3>`+F(s.C.map((c,j)=>`c${SB[j+1]} = ${pt(c)}`).join(' , &nbsp; '))+
-  tbl(['Point',...P[0].map((_,d)=>dim[d]),...s.C.map((_,j)=>`d(c${SB[j+1]})`),'Cluster'],P.map((p,i)=>[N[i],...p.map(v=>fmt(v)),...s.D[i].map((d,j)=>j==s.l[i]?`<b>${fmt(d)}</b>`:fmt(d)),'C'+SB[s.l[i]+1]]),{hit:i=>s.l[i]==0});
-  if(s.same)o+=`<p><b>Converged</b>: مفيش ولا نقطة غيّرت الـ cluster بتاعها، فالـ centroids مش هتتغير.</p>`;
-  else{if(s.moved&&s.moved.length)o+=`<p>اللي غيّر مكانه: <bdi dir="ltr"><b>${s.moved.map(i=>N[i]).join(', ')}</b></bdi>.</p>`;
-   o+=F(...s.nc.map((c,j)=>{const g=P.filter((_,i)=>s.l[i]==j);return`new c${SB[j+1]} = ( ${meanTxt(g)} ) = <b>${pt(c)}</b>`}))}});
- const L=R[R.length-1];o+=`<h3>النتيجة</h3>`+F(...L.nc.map((c,j)=>`C${SB[j+1]} = { ${N.filter((_,i)=>L.l[i]==j).join(', ')} } , &nbsp; centroid ${pt(c)}`));
- if(w)o+=F(`WCSS = Σ ‖x − centroid‖²`,...L.nc.map((c,j)=>{const g=P.filter((_,i)=>L.l[i]==j);return`C${SB[j+1]}: ${g.map(p=>fmt(eu(p,c)**2)).join(' + ')} = ${fmt(sum(g.map(p=>eu(p,c)**2)))}`}),`WCSS = <b>${fmt(wcss(P,L.l,L.nc))}</b>`);
- return o}
-function solveWCSS(Ks){return tbl(['K','Centroids','WCSS'],Ks.map(G=>{const c=G.map(mean),s=G.map((g,i)=>sum(g.map(v=>(v-c[i])**2)));return[G.length,c.map(v=>fmt(v)).join(' , '),(s.length>1?s.map(v=>fmt(v)).join(' + ')+' = ':'')+`<b>${fmt(sum(s))}</b>`]}))}
 // ---------- distances matrix and silhouette
 const dmat=(P,f=eu)=>P.map(a=>P.map(b=>f(a,b)));
 const dmT=(N,D,hit)=>{let r=0;return`<div class="tw"><table class="n mx"><thead><tr><th></th>${N.map(n=>`<th>${n}</th>`).join('')}</tr></thead><tbody>${D.map((row,i)=>`<tr><th>${N[i]}</th>${row.map((v,j)=>`<td class="${hit&&((hit[0]==i&&hit[1]==j)||(hit[0]==j&&hit[1]==i))?'gd':''}">${hit&&((hit[0]==i&&hit[1]==j)||(hit[0]==j&&hit[1]==i))?`<b>${fmt(v)}</b>`:fmt(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`};
 function silRun(D,l){return l.map((c,i)=>{const own=l.map((v,j)=>v==c&&j!=i?j:-1).filter(j=>j>=0),oth=[...new Set(l)].filter(v=>v!=c).map(v=>{const J=l.map((w,j)=>w==v?j:-1).filter(j=>j>=0);return{v,J,m:mean(J.map(j=>D[i][j]))}}).sort((a,b)=>a.m-b.m)[0];
  const a=own.length?mean(own.map(j=>D[i][j])):0,b=oth.m;return{i,own,oth,a,b,s:own.length?(b-a)/Math.max(a,b):0}})}
 const avTxt=(D,i,J)=>J.length>1?`(${J.map(j=>fmt(D[i][j])).join(' + ')})/${J.length} = `:'';
-function solveSil(D,l,N){const R=silRun(D,l);return tbl(['Point','Cluster','a(i)','b(i)','s(i) = (b − a) / max'],R.map(r=>[N[r.i],'C'+SB[l[r.i]],avTxt(D,r.i,r.own)+fmt(r.a),avTxt(D,r.i,r.oth.J)+fmt(r.b),`(${fmt(r.b)} − ${fmt(r.a)}) / ${fmt(Math.max(r.a,r.b))} = <b>${fmt(r.s)}</b>`]))+F(`average = ${fr(R.map(r=>par(+r.s.toFixed(4))).join(' + '),R.length)} = <b>${fmt(mean(R.map(r=>r.s)))}</b>`)}
 // ---------- hierarchical
 function hierRun(D0,N,link){let cl=N.map((n,i)=>({n,m:[i],h:0})),steps=[];const d=(a,b)=>{const v=a.m.flatMap(i=>b.m.map(j=>D0[i][j]));return link=='single'?Math.min(...v):link=='complete'?Math.max(...v):mean(v)};
  while(cl.length>1){const M=cl.map(a=>cl.map(b=>a==b?0:d(a,b)));let best=null;for(let i=0;i<cl.length;i++)for(let j=i+1;j<cl.length;j++)if(!best||M[i][j]<best[2]-1e-9)best=[i,j,M[i][j]];
@@ -698,22 +658,10 @@ function dendro(root,N,{cut=null,W=460,H=290,col=null}={}){const lv=[];(function
  if(cut!=null)g+=`<line x1="${L}" x2="${W-6}" y1="${Y(cut)}" y2="${Y(cut)}" stroke="${css('s2')}" stroke-width="2" stroke-dasharray="6 4"/>`;
  return`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Dendrogram" style="max-width:${W}px">${g}<text x="${L}" y="11">distance</text></svg>`}
 const cutAt=(root,h)=>{const o=[];(function w(n){n.k&&n.h>h?n.k.forEach(w):o.push(n)})(root);return o};
-function solveHier({P,N,link,show=true}){const D=dmat(P),R=hierRun(D,N,link),fn=link=='single'?'min':'max';let o=show?`<h3>1) جدول المسافات</h3>`+F(`d(${N[0]}, ${N[1]}) = √((${fmt(P[0][0])} − ${fmt(P[1][0])})² + (${fmt(P[0][1])} − ${fmt(P[1][1])})²) = ${fmt(eu(P[0],P[1]))}`):'';
- R.steps.forEach((s,k)=>{o+=`<h3>Merge ${k+1}</h3>`+dmT(s.cl.map(c=>c.n),s.M,[s.i,s.j])+F(`min = ${fmt(s.h)} → merge <b>${s.a.n}</b> and <b>${s.b.n}</b>`,...s.rest.map(c=>{const f=n=>s.cl.indexOf(n),p=s.M[f(s.a)][f(c)],q=s.M[f(s.b)][f(c)];return`d(${s.nw.n}, ${c.n}) = ${fn}( ${fmt(p)} , ${fmt(q)} ) = <b>${fmt(fn=='min'?Math.min(p,q):Math.max(p,q))}</b>`}))});
- return o+`<h3>Dendrogram</h3>`+dendro(R.root,N)}
 // ---------- perceptron
 function percRun({x,y,w,eta,ge,lo=0,max=30}){const E=[];w=[...w];for(let e=0;e<max;e++){const rows=[];let ch=false;x.forEach((r,i)=>{const X=[1,...r],b=[...w],net=sum(X.map((v,j)=>v*w[j])),p=(ge?net>=0:net>0)?1:lo;if(p!=y[i]){w=w.map((v,j)=>v+eta*(y[i]-p)*X[j]);ch=true}rows.push({X,b,net,p,t:y[i],w:[...w],up:p!=y[i]})});E.push({rows,ch});if(!ch)break}return{E,w,ok:!E[E.length-1].ch}}
-function solvePerc(o){const R=percRun(o);return R.E.map((e,k)=>`<h3>Epoch ${k+1}</h3>`+tbl(['(x₀, x₁, x₂)','Weights','Net','y′','y','New weights'],e.rows.map(r=>[`(${r.X.map(v=>fmt(v)).join(', ')})`,`(${r.b.map(v=>fmt(v)).join(', ')})`,`${r.X.map((v,j)=>par(r.b[j]*v||0)).join(' + ')} = <b>${fmt(r.net)}</b>`,r.p<0?'−1':r.p,r.t<0?'−1':r.t,r.up?`<b>(${r.w.map(v=>fmt(v)).join(', ')})</b>`:'✓ زي ما هي']),{hit:i=>e.rows[i].up})+
-  (e.rows.some(r=>r.up)?F(...e.rows.filter(r=>r.up).map(r=>`w = (${r.b.map(v=>fmt(v)).join(', ')}) + ${o.eta} × (${r.t<0?'−1':r.t} − ${par(r.p)}) × (${r.X.map(v=>fmt(v)).join(', ')}) = <b>(${r.w.map(v=>fmt(v)).join(', ')})</b>`)):'')).join('')+(R.ok?`<p>آخر epoch كلها عدت من غير تحديث، فالتدريب خلص.</p>`+F(`<b>Final weights: w₀ = ${fmt(R.w[0])} , w₁ = ${fmt(R.w[1])} , w₂ = ${fmt(R.w[2])}</b>`)+percSvg(R.w):'<p>لسه ما وصلش.</p>')}
 // ---------- 2 inputs, 2 hidden, 1 or 2 outputs (sigmoid)
 function nnRun({i,W,bh,V,bo,t,lr}){const zh=W.map((w,k)=>w[0]*i[0]+w[1]*i[1]+bh[k]),h=zh.map(sig),zo=V.map((v,k)=>v[0]*h[0]+v[1]*h[1]+bo[k]),o=zo.map(sig),E=t?o.map((v,k)=>.5*(t[k]-v)**2):null,dO=t?o.map((v,k)=>(v-t[k])*v*(1-v)):null,nV=t?V.map((v,k)=>v.map((q,j)=>q-lr*dO[k]*h[j])):null,dh=t?h.map((v,j)=>sum(V.map((q,k)=>q[j]*dO[k]))*v*(1-v)):null,nW=t?W.map((w,j)=>w.map((q,k)=>q-lr*dh[j]*i[k])):null;return{zh,h,zo,o,E,dO,nV,dh,nW}}
-function solveNN(q,{hidden=false}={}){const r=nnRun(q),m=q.V.length,oN=k=>m==1?'o':'o'+SB[k+1],f=(v,d=6)=>fmt(v,d);
- let s=`<h3><bdi dir="ltr">1) Forward: hidden layer</bdi></h3>`+F(...q.W.map((w,j)=>`z<sub>h${j+1}</sub> = ${f(w[0])}×${f(q.i[0])} + ${f(w[1])}×${f(q.i[1])} + ${f(q.bh[j])} = ${f(r.zh[j])} &nbsp; → &nbsp; h${SB[j+1]} = g(${f(r.zh[j])}) = <b>${f(r.h[j])}</b>`))+
- `<h3><bdi dir="ltr">2) Forward: output layer</bdi></h3>`+F(...q.V.map((v,k)=>`z<sub>${oN(k)}</sub> = ${f(v[0])}×${f(r.h[0])} + ${f(v[1])}×${f(r.h[1])} + ${f(q.bo[k])} = ${f(r.zo[k])} &nbsp; → &nbsp; ${oN(k)} = <b>${f(r.o[k])}</b>`))+netSvg(q,{h:r.h,o:r.o});if(!q.t)return s;
- s+=`<h3><bdi dir="ltr">3) Error</bdi></h3>`+F(`E = ${q.t.map((t,k)=>`½(${f(r.o[k])} − ${t})²`).join(' + ')} = <b>${f(sum(r.E))}</b>`)+`<h3>4) δ للـ output</h3>`+F(...r.dO.map((d,k)=>`δ<sub>${oN(k)}</sub> = (${f(r.o[k])} − ${q.t[k]}) × ${f(r.o[k])} × (1 − ${f(r.o[k])}) = <b>${f(d)}</b>`))+
- `<h3>5) الأوزان الجديدة</h3>`+F(...q.V.flatMap((v,k)=>v.map((w,j)=>`w${SB[5+2*k+j]} = ${f(w)} − ${q.lr} × (${f(r.dO[k])} × ${f(r.h[j])}) = <b>${f(r.nV[k][j])}</b>`)));
- if(hidden)s+=`<h3>6) δ للـ hidden (بالأوزان القديمة)</h3>`+F(...r.dh.map((d,j)=>`δ<sub>h${j+1}</sub> = (${q.V.map((v,k)=>`${f(v[j])}×${par(+r.dO[k].toFixed(6))}`).join(' + ')}) × ${f(r.h[j])} × (1 − ${f(r.h[j])}) = <b>${f(d,8)}</b>`))+F(...q.W.flatMap((w,j)=>w.map((v,k)=>`w${SB[1+2*j+k]} = ${f(v)} − ${q.lr} × (${f(r.dh[j],8)} × ${f(q.i[k])}) = <b>${f(r.nW[j][k],8)}</b>`)));
- return s+`<h3>الشبكة بعد التحديث</h3>`+netSvg(q,{h:r.h,o:r.o,dO:r.dO,V:r.nV,...(hidden?{dh:r.dh,W:r.nW}:{})},'',hidden?'VW':'V')+'<p class="sm mut">الأوزان الملونة هي اللي اتحدّثت.</p>'}
 // ---------- CNN
 const pad=(I,p)=>p?Array.from({length:I.length+2*p},(_,i)=>Array.from({length:I[0].length+2*p},(_,j)=>(I[i-p]||[])[j-p]??0)):I;
 const outN=(N,F,S,P=0)=>Math.floor((N+2*P-F)/S)+1;
@@ -721,9 +669,111 @@ function conv(I,K,s=1,p=0){const M=pad(I,p),k=K.length,n=outN(I.length,k,s,p),c=
 const winOf=(M,i,j,f,s)=>Array.from({length:f},(_,a)=>M[i*s+a].slice(j*s,j*s+f)).flat();
 function poolM(M,f,s,ty){const n=outN(M.length,f,s),c=outN(M[0].length,f,s);return Array.from({length:n},(_,i)=>Array.from({length:c},(_,j)=>{const w=winOf(M,i,j,f,s);return ty=='max'?Math.max(...w):ty=='avg'?mean(w):w[0]}))}
 const mat=(M,hit)=>`<div class="tw"><table class="n mx"><tbody>${M.map((r,i)=>`<tr>${r.map((v,j)=>`<td class="${hit&&hit(i,j)?'gd':''}">${fmt(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-function solveConv(I,K,s=1,p=0){const M=pad(I,p),k=K.length,R=conv(I,K,s,p),fl=K.flat();return F(`output = ${fr(`${I.length} + 2×${p} − ${k}`,s)} + 1 = ${R.length} &nbsp; → &nbsp; ${R.length} × ${R[0].length}`)+F(...R.flatMap((r,i)=>r.map((v,j)=>`(${i+1},${j+1}): ${winOf(M,i,j,k,s).map((a,n)=>fl[n]?`${par(a)}×${par(fl[n])}`:'').filter(Boolean).join(' + ')} = <b>${fmt(v)}</b>`)))+(fl.includes(0)?'<p class="sm mut">الخانات اللي قصادها 0 في الـ filter مش مكتوبة لأنها بصفر.</p>':'')+`<h3>Feature map</h3>`+mat(R)}
-function solvePool(M,f,s,ty){const R=poolM(M,f,s,ty);return F(...R.flatMap((r,i)=>r.map((v,j)=>{const w=winOf(M,i,j,f,s).map(x=>fmt(x));return`(${i+1},${j+1}): ${ty=='max'?`max(${w.join(', ')})`:`(${w.join(' + ')}) / ${w.length}`} = <b>${fmt(v)}</b>`})))+mat(R)}
-function solveSize({N,D,F:f,K,S,P,pf,ps}){const o=outN(N,f,S,P),par1=f*f*D+1;let s=F(`output = ${fr(`${N} + 2×${P} − ${f}`,S)} + 1 = ${o} &nbsp; → &nbsp; <b>${o} × ${o} × ${K}</b>`)+F(`params per filter = ${f}×${f}×${D} + 1 = ${par1}`,`total = ${par1} × ${K} = <b>${(par1*K).toLocaleString('en')}</b>`);if(pf){const q=outN(o,pf,ps);s+=F(`pool output = ${fr(`${o} − ${pf}`,ps)} + 1 = ${q} &nbsp; → &nbsp; <b>${q} × ${q} × ${K}</b>`,`pool params = <b>0</b>`)}return s}
+// written solutions. Every step shows the law first, then the numbers put into it, then the result.
+// The calculations themselves live in solve.js and solve2.js.
+const LW=(f,n='')=>`<div class="law"><b class="lh">القانون</b>${F(...[f].flat())}${n?`<p class="sm">${n}</p>`:''}</div>`;
+const SUBS=(...l)=>`<div class="subs"><b class="lh">التعويض</b>${F(...l)}</div>`;
+const ST=(n,t)=>`<h3>الخطوة ${n}: ${t}</h3>`,IT=t=>`<h3 class="it lt">${t}</h3>`,ALL='<h3>كله في جدول واحد (اكتبه كده في الورقة)</h3>';
+const more=(t,h)=>`<details><summary>${t}</summary><div class="in">${h}</div></details>`;
+const sbn=n=>[...String(n)].map(d=>SB[d]).join('');
+const sg=(a,d=4)=>a.map((v,i)=>i?(v<0?`− ${fmt(-v,d)}`:`+ ${fmt(v,d)}`):fmt(v,d)).join(' ');
+// distance between two points, written out
+const DL={euclidean:'d = √((x₁ − x₂)² + (y₁ − y₂)²)',manhattan:'d = |x₁ − x₂| + |y₁ − y₂|'};
+const dTx=(p,q,m='euclidean',d=4)=>{const df=p.map((v,j)=>v-q[j]),r=m=='manhattan'?sum(df.map(Math.abs)):Math.hypot(...df),t=p.map((v,j)=>`${fmt(v)} − ${par(q[j])}`);return m=='manhattan'?`${t.map(v=>`|${v}|`).join(' + ')} = <b>${fmt(r,d)}</b>`:`√(${t.map(v=>`(${v})²`).join(' + ')}) = √(${df.map(v=>fmt(v*v)).join(' + ')}) = √${fmt(r*r)} = <b>${fmt(r,d)}</b>`};
+const pairs=(P,N,m)=>{const l=P.flatMap((p,i)=>P.slice(i+1).map((q,j)=>`d(${N[i]}, ${N[i+1+j]}) = ${dTx(p,q,m)}`));return LW(DL[m],'بنطبّقه على كل نقطتين. المسافة من A لـ B هي نفسها من B لـ A.')+(l.length>10?SUBS(...l.slice(0,3))+more('تعويض باقي المسافات',F(...l.slice(3))):SUBS(...l))};
+// ---------- lecture 2
+function solveKNN({rows,q,ks,metric='euclidean',cols}){
+ const D=distances(rows,q,metric),S=[...D].sort((a,b)=>a.d-b.d||a.i-b.i),rank={};S.forEach((s,i)=>rank[s.i]=i+1);const K=Math.max(...ks),v=x=>typeof x=='number'?fmt(x):x,ham=metric=='hamming';
+ const law=ham?['Hamming = number of different columns','same → 0 , &nbsp; different → 1']:metric=='euclidean'?`Euclidean = √(${q.map((_,j)=>`(x${SB[j+1]} − q${SB[j+1]})²`).join(' + ')})`:`Manhattan = ${q.map((_,j)=>`|x${SB[j+1]} − q${SB[j+1]}|`).join(' + ')}`;
+ return ST(1,'المسافة بين النقطة الجديدة وكل صف')+LW(law,`x هو الصف من الجدول، و q هي النقطة الجديدة <bdi dir="ltr">(${q.map(v).join(', ')})</bdi>.`)+
+ SUBS(...D.map(s=>`row ${s.i+1}: ${ham?s.r.x.map((x,j)=>`(${x}, ${q[j]})→${s.df[j]}`).join(' , ')+` &nbsp; ⇒ &nbsp; ${s.df.join(' + ')} = <b>${s.d}</b>`:dTx(s.r.x,q,metric,3)}`))+
+ ST(2,'رتّب من الأصغر للأكبر')+tbl([...cols,'Class','Distance','Rank'],D.map(s=>[...s.r.x.map(v),s.r.c,`<b>${fmt(s.d,3)}</b>`,rank[s.i]]),{hit:i=>rank[i]<=K})+
+ ST(3,'خد أقرب K وصوّت')+LW('Prediction = the most common class among the K nearest')+ks.map(k=>{const w=vote(S,k);return SUBS(`K = ${k} → { ${S.slice(0,k).map(s=>`${s.r.c} (${fmt(s.d,3)})`).join(' , ')} }`,`Votes → ${w.txt}`,`<b>Prediction = ${w.win}</b>`)}).join('')}
+function solveCM(a){const c=cmCalc(a);return ST(1,'طلّع الأربع أرقام من الجدول')+LW(['TP = actual + , predicted +','FP = actual − , predicted +','FN = actual + , predicted −','TN = actual − , predicted −'],'الـ + هي الـ positive class.')+F(`TP = ${a.TP} , FP = ${a.FP} , FN = ${a.FN} , TN = ${a.TN}`,`Total = ${a.TP} + ${a.FP} + ${a.FN} + ${a.TN} = ${c.n}`)+
+ ST(2,'Accuracy')+LW(`Accuracy = ${fr('TP + TN','Total')}`)+SUBS(`Accuracy = ${fr(`${a.TP} + ${a.TN}`,c.n)} = ${fr(a.TP+a.TN,c.n)} = <b>${fmt(c.A)}</b>`)+
+ ST(3,'Precision')+LW(`Precision = ${fr('TP','TP + FP')}`)+SUBS(`Precision = ${fr(a.TP,`${a.TP} + ${a.FP}`)} = ${fr(a.TP,a.TP+a.FP)} = <b>${fmt(c.P)}</b>`)+
+ ST(4,'Recall')+LW(`Recall = ${fr('TP','TP + FN')}`)+SUBS(`Recall = ${fr(a.TP,`${a.TP} + ${a.FN}`)} = ${fr(a.TP,a.TP+a.FN)} = <b>${fmt(c.R)}</b>`)+
+ ST(5,'F1')+LW(`F1 = ${fr('2 × P × R','P + R')}`,'P هي الـ Precision، و R هي الـ Recall.')+SUBS(`F1 = ${fr(`2 × ${fmt(c.P)} × ${fmt(c.R)}`,`${fmt(c.P)} + ${fmt(c.R)}`)} = ${fr(fmt(2*c.P*c.R),fmt(c.P+c.R))} = <b>${fmt(c.F)}</b>`)}
+function solveMacro(M,N){const m=macro(M),g=M.map((r,i)=>r[i]);return ST(1,'Accuracy')+LW(`Accuracy = ${fr('Σ diagonal','Total')}`,'القطر هو الخانات اللي الـ actual فيها هو نفسه الـ predicted.')+SUBS(`Accuracy = ${fr(g.join(' + '),m.t)} = ${fr(sum(g),m.t)} = <b>${fmt(m.acc)}</b>`)+
+ ST(2,'Precision لكل كلاس')+LW(`Precision = ${fr('diagonal','column sum')}`,'العمود هو كل اللي الموديل قال عليهم الكلاس ده.')+SUBS(...m.per.map((p,i)=>`P(${N[i]}) = ${fr(p.d,M.map(r=>r[i]).join(' + '))} = ${fr(p.d,p.c)} = <b>${fmt(p.P)}</b>`))+
+ ST(3,'Recall لكل كلاس')+LW(`Recall = ${fr('diagonal','row sum')}`,'الصف هو كل اللي في الحقيقة من الكلاس ده.')+SUBS(...m.per.map((p,i)=>`R(${N[i]}) = ${fr(p.d,M[i].join(' + '))} = ${fr(p.d,p.r)} = <b>${fmt(p.R)}</b>`))+
+ ST(4,'F1 لكل كلاس')+LW(`F1 = ${fr('2 × P × R','P + R')}`)+SUBS(...m.per.map((p,i)=>`F1(${N[i]}) = ${p.P+p.R?fr(`2 × ${fmt(p.P)} × ${fmt(p.R)}`,`${fmt(p.P)} + ${fmt(p.R)}`)+' = ':''}<b>${fmt(p.F)}</b>`))+
+ ST(5,'Macro-F1')+LW(`Macro-F1 = ${fr('Σ F1','number of classes')}`)+SUBS(`Macro-F1 = ${fr(m.per.map(p=>fmt(p.F)).join(' + '),M.length)} = <b>${fmt(m.mf)}</b>`)}
+// ---------- lectures 5 and 6: shared parts
+const thEq=N=>N.map((v,j)=>` + θ${SB[j+1]}${v}`).join('');
+const thSub=(th,r)=>th.map((t,j)=>j?`${par(t)}×${par(r[j])}`:fmt(t,5)).join(' + ');
+const upd=(th,s,a)=>LW(`θⱼ := θⱼ − ${fr('α','m')} × Σ(e × xⱼ)`,`<bdi dir="ltr">θ₀</bdi> معاها Σe بس، لأن <bdi dir="ltr">x₀ = 1</bdi>. و<bdi dir="ltr">α = ${a}</bdi> و<bdi dir="ltr">m = ${s.m}</bdi> (عدد الصفوف). استخدم القيم القديمة للكل.`)+SUBS(...th.map((t,j)=>{const d=a/s.m*s.g[j];return`θ${SB[j]} = ${fmt(t,5)} − ${fr(a,s.m)} × (${fmt(s.g[j])}) = ${fmt(t,5)} ${d<0?'+':'−'} ${fmt(Math.abs(d),6)} = <b>${fmt(s.nt[j],5)}</b>`}));
+const grads=(X,s,N)=>LW([`Σe = e₁ + e₂ + …`,...N.map(v=>`Σ(e × ${v}) = e₁${v}⁽¹⁾ + e₂${v}⁽²⁾ + …`)],`كل خطأ مضروب في الـ x بتاع نفس الصف.`)+SUBS(`Σe = ${sg(s.e,5)} = <b>${fmt(s.g[0],5)}</b>`,...N.map((v,j)=>`Σ(e × ${v}) = ${s.e.map((e,i)=>`${par(+e.toFixed(5))}×${par(X[i][j+1])}`).join(' + ')} = <b>${fmt(s.g[j+1])}</b>`));
+const thNow=(th,k)=>F(th.map((t,j)=>`θ${SB[j]} = ${fmt(t,5)}`).join(' , &nbsp; '))+(k>1?'<p class="sm">دي قيم <bdi dir="ltr">θ</bdi> اللي طلعت من الدورة اللي فاتت. نفس القوانين بالظبط، بس بالأرقام دي.</p>':'');
+const drop=J=>F(`J: ${J.map(v=>fmt(v)).join('  →  ')}`);
+const predict=(X,th,N,s)=>LW(`ŷ = h(x) = θ₀${thEq(N)}`)+SUBS(...X.map((r,i)=>`ŷ${sbn(i+1)} = ${thSub(th,r)} = <b>${fmt(s.h[i],5)}</b>`));
+const costLin=(s,y)=>LW('e = ŷ − y','التوقع ناقص الحقيقي، مش العكس.')+SUBS(...s.e.map((e,i)=>`e${sbn(i+1)} = ${fmt(s.h[i],5)} − ${par(y[i])} = <b>${fmt(e,5)}</b>`));
+const costJ=s=>LW(`J(θ) = ${fr('1','2m')} × Σe²`,`<bdi dir="ltr">m = ${s.m}</bdi> (عدد الصفوف)، يعني بنقسم على ${2*s.m}.`)+SUBS(`Σe² = ${s.e.map(e=>`${par(+e.toFixed(5))}²`).join(' + ')}`,`Σe² = ${s.sq.map(v=>fmt(v)).join(' + ')} = ${fmt(s.SS)}`,`J = ${fr(fmt(s.SS),`2 × ${s.m}`)} = <b>${fmt(s.J)}</b>`);
+function solveGD({x,y,th,a,iters=1,names,finalJ}){const X=design(x),N=names||xn(th.length-1),Js=[];let o='';
+ for(let k=1;k<=iters;k++){const s=gdStep(X,y,th,a);Js.push(s.J);
+  o+=(iters>1?IT(`Iteration ${k}`):'')+thNow(th,k)+ST(1,'التوقع لكل صف')+predict(X,th,N,s)+ST(2,'الخطأ لكل صف')+costLin(s,y)+ST(3,'الـ cost')+costJ(s)+ST(4,'المجاميع اللي التحديث محتاجها')+grads(X,s,N)+ST(5,'حدّث كل <bdi dir="ltr">θ</bdi>')+upd(th,s,a)+ALL+
+  tbl([...N,'y','ŷ = h(x)','e = ŷ − y','e²',...N.map(v=>'e × '+v)],[...X.map((r,i)=>[...r.slice(1).map(v=>fmt(v)),fmt(y[i]),fmt(s.h[i],5),fmt(s.e[i],5),fmt(s.sq[i]),...r.slice(1).map(v=>fmt(s.e[i]*v,4))]),[...N.map((_,i)=>i?'':'Σ'),'','',fmt(s.g[0],5),fmt(s.SS),...s.g.slice(1).map(v=>fmt(v,4))]],{tot:1});th=s.nt}
+ if(finalJ){const s=gdStep(X,y,th,a);Js.push(s.J);o+=`<h3 class="it">الـ cost بعد آخر تحديث</h3>`+predict(X,th,N,s)+costLin(s,y)+costJ(s)+drop(Js)}
+ return o}
+function solveCost(x,y,th,label){const X=design(x),s=gdStep(X,y,th,0);return IT(label)+F(`θ₀ = ${fmt(th[0])} , &nbsp; θ₁ = ${fmt(th[1])}`)+ST(1,'التوقع لكل صف')+predict(X,th,['x'],s)+ST(2,'الخطأ لكل صف')+costLin(s,y)+ST(3,'الـ cost')+costJ(s)+ALL+tbl(['x','y','ŷ','e = ŷ − y','e²'],[...x.map((v,i)=>[fmt(v),fmt(y[i]),fmt(s.h[i]),fmt(s.e[i]),fmt(s.sq[i])]),['Σ','','','',fmt(s.SS)]],{tot:1})}
+// ---------- lecture 6
+const zhL=(X,th,N,s)=>ST(1,'احسب z لكل صف')+LW(`z = θ₀${thEq(N)}`)+SUBS(...X.map((r,i)=>`z${sbn(i+1)} = ${thSub(th,r)} = <b>${fmt(s.z[i],5)}</b>`))+ST(2,'دخّل z في الـ sigmoid')+LW(`h = g(z) = ${fr('1','1 + e<sup>−z</sup>')}`,'لو <bdi dir="ltr">z = 0</bdi> يبقى <bdi dir="ltr">h = 0.5</bdi> على طول.')+SUBS(...s.z.map((z,i)=>`h${sbn(i+1)} = ${fr('1',`1 + e<sup>${fmt(-z)}</sup>`)} = <b>${fmt(s.h[i],5)}</b>`));
+const llL=(y,s)=>LW(['y = 1: &nbsp; cost = −ln(h)','y = 0: &nbsp; cost = −ln(1 − h)',`J(θ) = ${fr('Σ cost','m')}`],'استخدم زرار ln في الآلة، مش log. والقسمة هنا على m، مش 2m.')+SUBS(...s.c.map((c,i)=>`y${sbn(i+1)} = ${y[i]} → cost = ${y[i]?`−ln(${fmt(s.h[i],5)})`:`−ln(1 − ${fmt(s.h[i],5)}) = −ln(${fmt(1-s.h[i],5)})`} = <b>${fmt(c)}</b>`),`J = ${fr(s.c.map(v=>fmt(v)).join(' + '),s.m)} = ${fr(fmt(s.S),s.m)} = <b>${fmt(s.J)}</b>`);
+function solveLogit({x,y,th,a,iters=1,finalJ}){const X=design(x),N=xn(th.length-1),Js=[];let o='';
+ for(let k=1;k<=iters;k++){const s=lgStep(X,y,th,a);Js.push(s.J);
+  o+=(iters>1?IT(`Iteration ${k}`):'')+thNow(th,k)+zhL(X,th,N,s)+ST(3,'الـ cost (log-loss)')+llL(y,s)+ST(4,'الخطأ لكل صف')+LW('e = h − y')+SUBS(...s.e.map((e,i)=>`e${sbn(i+1)} = ${fmt(s.h[i],5)} − ${y[i]} = <b>${fmt(e,5)}</b>`))+ST(5,'المجاميع اللي التحديث محتاجها')+grads(X,s,N)+ST(6,'حدّث كل <bdi dir="ltr">θ</bdi>')+upd(th,s,a)+ALL+
+  tbl([...N,'y','z','h = g(z)','cost','e = h − y',...N.map(v=>'e × '+v)],[...X.map((r,i)=>[...r.slice(1).map(v=>fmt(v)),y[i],fmt(s.z[i]),fmt(s.h[i]),`${y[i]?'−ln(h)':'−ln(1−h)'} = ${fmt(s.c[i])}`,fmt(s.e[i]),...r.slice(1).map(v=>fmt(s.e[i]*v))]),['Σ',...N.slice(1).map(()=>''),'','','',fmt(s.S),fmt(s.g[0]),...s.g.slice(1).map(v=>fmt(v))]],{tot:1});th=s.nt}
+ if(finalJ){const s=lgStep(X,y,th,a);Js.push(s.J);o+=`<h3 class="it">الـ cost بعد آخر تحديث</h3>`+thNow(th,1)+zhL(X,th,N,s)+ST(3,'الـ cost (log-loss)')+llL(y,s)+drop(Js)}
+ return o}
+function solvePred(th,x,names){const z=sum([1,...x].map((v,j)=>v*th[j])),h=sig(z),N=xn(x.length);return ST(1,'احسب z')+LW(`z = θ₀${thEq(N)}`)+SUBS(`z = ${thSub(th,[1,...x])}`,`z = ${sg([1,...x].map((v,j)=>v*th[j]))} = <b>${fmt(z)}</b>`)+
+ ST(2,'دخّل z في الـ sigmoid')+LW(`h(x) = ${fr('1','1 + e<sup>−z</sup>')}`,'خد بالك من الإشارة: الأس هو سالب z.')+SUBS(`h = ${fr('1',`1 + e<sup>${fmt(-z)}</sup>`)} = ${fr('1',`1 + ${fmt(Math.exp(-z))}`)} = <b>${fmt(h)}</b>`)+
+ ST(3,'قرر الكلاس')+LW(['h ≥ 0.5 &nbsp; (z ≥ 0) &nbsp; → &nbsp; y = 1','h &lt; 0.5 &nbsp; (z &lt; 0) &nbsp; → &nbsp; y = 0'])+SUBS(`${fmt(h)} ${h>=.5?'≥':'&lt;'} 0.5 → <b>${names?names[h>=.5?1:0]:'y = '+(h>=.5?1:0)}</b>`)}
+// ---------- lecture 8
+function solveKM({P,N,C,iters=30,w=true}){const R=kmRun(P,C,iters),K=C.length,dim=['X','Y'];let o='';
+ R.forEach((s,k)=>{const l=P.flatMap((p,i)=>s.C.map((c,j)=>`d(${N[i]}, c${SB[j+1]}) = ${dTx(p,c)}`));
+  o+=(iters>1?IT(`Iteration ${k+1}`):'')+F(s.C.map((c,j)=>`c${SB[j+1]} = ${pt(c)}`).join(' , &nbsp; '))+ST(1,'المسافة من كل نقطة لكل centroid')+LW('d = √((x − cₓ)² + (y − c<sub>y</sub>)²)')+(k?more('التعويض لكل نقطة',F(...l)):SUBS(...l))+
+  ST(2,'كل نقطة تروح لأقرب centroid')+LW('Cluster = the centroid with the smallest d')+tbl(['Point',...P[0].map((_,d)=>dim[d]),...s.C.map((_,j)=>`d(c${SB[j+1]})`),'Cluster'],P.map((p,i)=>[N[i],...p.map(v=>fmt(v)),...s.D[i].map((d,j)=>j==s.l[i]?`<b>${fmt(d)}</b>`:fmt(d)),'C'+SB[s.l[i]+1]]),{hit:i=>s.l[i]==0});
+  if(s.same)o+=`<p><b>Converged</b>: مفيش ولا نقطة غيّرت الـ cluster بتاعها، فالـ centroids مش هتتغير.</p>`;
+  else{if(s.moved&&s.moved.length)o+=`<p>اللي غيّر مكانه: <bdi dir="ltr"><b>${s.moved.map(i=>N[i]).join(', ')}</b></bdi>.</p>`;
+   o+=ST(3,'الـ centroids الجديدة')+LW(`new c = ( ${fr('Σx','n')} , ${fr('Σy','n')} )`,'المتوسط لنقط الـ cluster بس. n هي عدد نقط الـ cluster ده.')+SUBS(...s.nc.map((c,j)=>{const g=P.filter((_,i)=>s.l[i]==j);return`new c${SB[j+1]} = ( ${meanTxt(g)} ) = <b>${pt(c)}</b>`}))}});
+ const L=R[R.length-1];o+=`<h3 class="it">النتيجة</h3>`+F(...L.nc.map((c,j)=>`C${SB[j+1]} = { ${N.filter((_,i)=>L.l[i]==j).join(', ')} } , &nbsp; centroid ${pt(c)}`));
+ if(w)o+=`<h3>WCSS</h3>`+LW('WCSS = Σ ( (x − cₓ)² + (y − c<sub>y</sub>)² )','مربع المسافة، يعني من غير جذر. كل نقطة مع الـ centroid بتاعها.')+SUBS(...P.map((p,i)=>`${N[i]}: ${p.map((v,d)=>`(${fmt(v)} − ${par(+L.nc[L.l[i]][d].toFixed(5))})²`).join(' + ')} = ${fmt(eu(p,L.nc[L.l[i]])**2)}`),...L.nc.map((c,j)=>{const g=P.filter((_,i)=>L.l[i]==j);return`C${SB[j+1]}: ${g.map(p=>fmt(eu(p,c)**2)).join(' + ')} = ${fmt(sum(g.map(p=>eu(p,c)**2)))}`}),`WCSS = <b>${fmt(wcss(P,L.l,L.nc))}</b>`);
+ return o}
+function solveWCSS(Ks){return LW([`μ = ${fr('Σx','n')}`,'WCSS = Σ over clusters Σ (x − μ)²'],'μ هي الـ centroid: متوسط نقط الـ cluster.')+Ks.map(G=>{const c=G.map(mean),s=G.map((g,i)=>sum(g.map(v=>(v-c[i])**2)));return(Ks.length>1?IT(`K = ${G.length}`):'')+SUBS(...G.flatMap((g,i)=>[`μ${SB[i+1]} = ${fr(g.map(v=>fmt(v)).join(' + '),g.length)} = <b>${fmt(c[i])}</b>`,`C${SB[i+1]}: ${g.map(v=>`(${fmt(v)} − ${fmt(c[i])})²`).join(' + ')} = ${g.map(v=>fmt((v-c[i])**2)).join(' + ')} = <b>${fmt(s[i])}</b>`]),`WCSS = ${s.length>1?s.map(v=>fmt(v)).join(' + ')+' = ':''}<b>${fmt(sum(s))}</b>`)}).join('')+
+ (Ks.length>1?ALL+tbl(['K','Centroids','WCSS'],Ks.map(G=>{const c=G.map(mean);return[G.length,c.map(v=>fmt(v)).join(' , '),`<b>${fmt(sum(G.map((g,i)=>sum(g.map(v=>(v-c[i])**2)))))}</b>`]})):'')}
+function solveSil(D,l,N){const R=silRun(D,l),av=(r,J,m,n)=>`${n}(${N[r.i]}) = ${fr(J.map(j=>`d(${N[r.i]},${N[j]})`).join(' + '),J.length)} = ${fr(J.map(j=>fmt(D[r.i][j])).join(' + '),J.length)} = <b>${fmt(m)}</b>`;return ST(1,'<bdi dir="ltr">a(i)</bdi> جوه نفس الـ cluster')+LW('a(i) = mean distance to the other points in its own cluster','النقطة نفسها مش بتتعد. الأرقام من جدول المسافات.')+SUBS(...R.map(r=>r.own.length?av(r,r.own,r.a,'a'):`a(${N[r.i]}) = 0 &nbsp; (alone in its cluster)`))+
+ ST(2,'<bdi dir="ltr">b(i)</bdi> لأقرب cluster تاني')+LW('b(i) = mean distance to the points of the nearest other cluster')+SUBS(...R.map(r=>av(r,r.oth.J,r.b,'b')))+
+ ST(3,'<bdi dir="ltr">s(i)</bdi>')+LW(`s(i) = ${fr('b(i) − a(i)','max( a(i) , b(i) )')}`)+SUBS(...R.map(r=>r.own.length?`s(${N[r.i]}) = ${fr(`${fmt(r.b)} − ${fmt(r.a)}`,`max(${fmt(r.a)}, ${fmt(r.b)})`)} = ${fr(fmt(r.b-r.a),fmt(Math.max(r.a,r.b)))} = <b>${fmt(r.s)}</b>`:`s(${N[r.i]}) = <b>0</b>`))+
+ ST(4,'متوسط الـ silhouette')+LW(`average = ${fr('Σ s(i)','number of points')}`)+SUBS(`average = ${fr(R.map(r=>par(+r.s.toFixed(4))).join(' + '),R.length)} = <b>${fmt(mean(R.map(r=>r.s)))}</b>`)+
+ ALL+tbl(['Point','Cluster','a(i)','b(i)','s(i)'],R.map(r=>[N[r.i],'C'+SB[l[r.i]],fmt(r.a),fmt(r.b),`<b>${fmt(r.s)}</b>`]))}
+function solveHier({P,N,link,show=true}){const D=dmat(P),R=hierRun(D,N,link),fn=link=='single'?'min':'max';let o=show?`<h3>جدول المسافات</h3>`+pairs(P,N,'euclidean'):'';
+ o+=`<h3>قانون الـ ${link} linkage</h3>`+LW(`d(AB, C) = ${fn}( d(A, C) , d(B, C) )`,`الدمج نفسه دايمًا لأقل رقم في الجدول. الـ ${fn} بتستخدمها بعد الدمج، وإنت بتحسب المسافة للمجموعة الجديدة.`);
+ R.steps.forEach((s,k)=>{o+=IT(`Merge ${k+1}`)+dmT(s.cl.map(c=>c.n),s.M,[s.i,s.j])+F(`smallest = ${fmt(s.h)} → merge <b>${s.a.n}</b> and <b>${s.b.n}</b> , &nbsp; height = <b>${fmt(s.h)}</b>`)+(s.rest.length?SUBS(...s.rest.map(c=>{const f=n=>s.cl.indexOf(n),p=s.M[f(s.a)][f(c)],q=s.M[f(s.b)][f(c)];return`d(${s.nw.n}, ${c.n}) = ${fn}( d(${s.a.n}, ${c.n}) , d(${s.b.n}, ${c.n}) ) = ${fn}( ${fmt(p)} , ${fmt(q)} ) = <b>${fmt(fn=='min'?Math.min(p,q):Math.max(p,q))}</b>`})):'')});
+ return o+`<h3>Dendrogram</h3><p>ارتفاع كل وصلة هو المسافة اللي حصل عندها الدمج.</p>`+dendro(R.root,N)}
+// ---------- lecture 9
+function solvePerc(o){const R=percRun(o),lo=o.lo?'−1':0,n=v=>v<0?'−1':v,cond=v=>o.ge?(v>=0?'≥ 0':'&lt; 0'):(v>0?'&gt; 0':'≤ 0');
+ return ST(1,'الـ Net والتوقع')+LW(['Net = w₀x₀ + w₁x₁ + w₂x₂ , &nbsp; x₀ = 1',`y′ = f(Net) = 1 if Net ${o.ge?'≥':'&gt;'} 0 , else ${lo}`])+ST(2,'التحديث، لو التوقع غلط بس')+LW(['y′ = y → do nothing','y′ ≠ y → wⱼ := wⱼ + η × (y − y′) × xⱼ'],`<bdi dir="ltr">η = ${o.eta}</bdi>. الأوزان الجديدة بتدخل بيها على الصف اللي بعده على طول.`)+
+ R.E.map((e,k)=>IT(`Epoch ${k+1}`)+SUBS(...e.rows.flatMap((r,i)=>[`<b>row ${i+1}:</b> Net = ${r.X.map((v,j)=>`${par(r.b[j])}×${par(v)}`).join(' + ')} = <b>${fmt(r.net)}</b> ${cond(r.net)} → y′ = ${n(r.p)} , y = ${n(r.t)} ${r.up?'✗ update':'✓'}`,...(r.up?r.b.map((v,j)=>`&emsp; w${SB[j]} = ${fmt(v)} + ${o.eta}×(${n(r.t)} − ${par(r.p)})×${par(r.X[j])} = <b>${fmt(r.w[j])}</b>`):[])]))+
+  tbl(['(x₀, x₁, x₂)','Weights','Net','y′','y','New weights'],e.rows.map(r=>[`(${r.X.map(v=>fmt(v)).join(', ')})`,`(${r.b.map(v=>fmt(v)).join(', ')})`,`<b>${fmt(r.net)}</b>`,n(r.p),n(r.t),r.up?`<b>(${r.w.map(v=>fmt(v)).join(', ')})</b>`:'✓ زي ما هي']),{hit:i=>e.rows[i].up})).join('')+
+ (R.ok?`<p>آخر epoch كلها عدت من غير تحديث، فالتدريب خلص.</p>`+F(`<b>Final weights: w₀ = ${fmt(R.w[0])} , w₁ = ${fmt(R.w[1])} , w₂ = ${fmt(R.w[2])}</b>`)+percSvg(R.w):'<p>لسه ما وصلش.</p>')}
+function solveNN(q,{hidden=false}={}){const r=nnRun(q),m=q.V.length,x=q.nm||'x',oN=k=>m==1?'o':'o'+SB[k+1],tN=k=>m==1?'t':'t'+SB[k+1],f=(v,d=6)=>fmt(v,d),p=(v,d=6)=>v<0?`(${f(v,d)})`:f(v,d),W=n=>'w'+SB[n],sgm=z=>fr('1',`1 + e<sup>${f(-z)}</sup>`),step=(w,g,d=6)=>`${f(w)} ${g<0?'+':'−'} ${f(Math.abs(g),d+2)}`;
+ let s=ST(1,'الـ hidden layer (forward)')+LW([`z = Σ (weight × input) + bias`,`h = g(z) = ${fr('1','1 + e<sup>−z</sup>')}`],'اجمع كل سهم داخل على الدايرة: الوزن اللي عليه مضروب في اللي طالع منه.')+SUBS(...q.W.flatMap((w,j)=>[`z<sub>h${j+1}</sub> = ${W(1+2*j)}${x}₁ + ${W(2+2*j)}${x}₂ + b₁ = ${f(w[0])}×${p(q.i[0])} + ${f(w[1])}×${p(q.i[1])} + ${f(q.bh[j])} = ${f(r.zh[j])}`,`h${SB[j+1]} = ${sgm(r.zh[j])} = <b>${f(r.h[j])}</b>`]))+
+ ST(2,'الـ output layer (forward)')+LW([`z = Σ (weight × h) + bias`,`o = g(z) = ${fr('1','1 + e<sup>−z</sup>')}`],'نفس القانون، بس الـ inputs هنا بقت <bdi dir="ltr">h₁</bdi> و<bdi dir="ltr">h₂</bdi>.')+SUBS(...q.V.flatMap((v,k)=>[`z<sub>${oN(k)}</sub> = ${W(5+2*k)}h₁ + ${W(6+2*k)}h₂ + b₂ = ${f(v[0])}×${f(r.h[0])} + ${f(v[1])}×${f(r.h[1])} + ${f(q.bo[k])} = ${f(r.zo[k])}`,`${oN(k)} = ${sgm(r.zo[k])} = <b>${f(r.o[k])}</b>`]))+netSvg(q,{h:r.h,o:r.o});if(!q.t)return s;
+ s+=ST(3,'الـ error')+LW(m==1?'E = ½ (o − t)²':'E = ½ (o₁ − t₁)² + ½ (o₂ − t₂)²','t هو الـ target.')+SUBS(`E = ${q.t.map((t,k)=>`½(${f(r.o[k])} − ${t})²`).join(' + ')}${m>1?` = ${r.E.map(v=>f(v)).join(' + ')}`:''} = <b>${f(sum(r.E))}</b>`)+
+ ST(4,'δ بتاعة الـ output')+LW('δ<sub>o</sub> = (o − t) × o × (1 − o)','<bdi dir="ltr">(o − t)</bdi> مشتقة الـ error، و<bdi dir="ltr">o(1 − o)</bdi> مشتقة الـ sigmoid.')+SUBS(...r.dO.map((d,k)=>`δ<sub>${oN(k)}</sub> = (${f(r.o[k])} − ${q.t[k]}) × ${f(r.o[k])} × (1 − ${f(r.o[k])}) = ${p(r.o[k]-q.t[k])} × ${f(r.o[k])} × ${f(1-r.o[k])} = <b>${f(d)}</b>`))+
+ ST(5,'الأوزان الداخلة على الـ output')+LW(['∂E/∂w = δ<sub>o</sub> × h','w<sub>new</sub> = w − η × δ<sub>o</sub> × h'],`<bdi dir="ltr">η = ${q.lr}</bdi>. الـ δ من الدايرة اللي السهم رايح لها، والـ h من الدايرة اللي السهم طالع منها.`)+SUBS(...q.V.flatMap((v,k)=>v.map((w,j)=>`${W(5+2*k+j)} = ${W(5+2*k+j)} − η × δ<sub>${oN(k)}</sub> × h${SB[j+1]} = ${f(w)} − ${q.lr} × ${p(r.dO[k])} × ${f(r.h[j])} = ${step(w,q.lr*r.dO[k]*r.h[j],4)} = <b>${f(r.nV[k][j])}</b>`)));
+ if(hidden)s+=ST(6,'δ بتاعة الـ hidden (بالأوزان القديمة)')+LW(['δ<sub>h</sub> = Σ (w × δ<sub>o</sub>) × h × (1 − h)',...[0,1].map(j=>`δ<sub>h${j+1}</sub> = (${q.V.map((_,k)=>`${W(5+2*k+j)}δ<sub>${oN(k)}</sub>`).join(' + ')}) × h${SB[j+1]} × (1 − h${SB[j+1]})`)],'خد الأسهم اللي طالعة من الـ h دي، بقيمها قبل التحديث.')+SUBS(...r.dh.map((d,j)=>`δ<sub>h${j+1}</sub> = (${q.V.map((v,k)=>`${f(v[j])}×${p(r.dO[k])}`).join(' + ')}) × ${f(r.h[j])} × (1 − ${f(r.h[j])}) = ${p(sum(q.V.map((v,k)=>v[j]*r.dO[k])))} × ${f(r.h[j]*(1-r.h[j]))} = <b>${f(d,8)}</b>`))+
+  ST(7,'الأوزان الداخلة على الـ hidden')+LW([`w<sub>new</sub> = w − η × δ<sub>h</sub> × ${x}`])+SUBS(...q.W.flatMap((w,j)=>w.map((v,k)=>`${W(1+2*j+k)} = ${W(1+2*j+k)} − η × δ<sub>h${j+1}</sub> × ${x}${SB[k+1]} = ${f(v)} − ${q.lr} × ${p(r.dh[j],8)} × ${p(q.i[k])} = ${step(v,q.lr*r.dh[j]*q.i[k])} = <b>${f(r.nW[j][k],8)}</b>`)));
+ return s+`<h3>الشبكة بعد التحديث</h3>`+netSvg(q,{h:r.h,o:r.o,dO:r.dO,V:r.nV,...(hidden?{dh:r.dh,W:r.nW}:{})},'',hidden?'VW':'V')+'<p class="sm mut">الأوزان الملونة هي اللي اتحدّثت.</p>'}
+// ---------- lecture 10
+const CO=`output = ${fr('N + 2P − F','S')} + 1`;
+function solveConv(I,K,s=1,p=0){const M=pad(I,p),k=K.length,R=conv(I,K,s,p),fl=K.flat();return ST(1,'حجم الناتج')+LW(CO,'N مقاس الصورة، P الـ padding، F مقاس الـ filter، S الـ stride.')+SUBS(`output = ${fr(`${I.length} + 2×${p} − ${k}`,s)} + 1 = ${R.length} &nbsp; → &nbsp; ${R.length} × ${R[0].length}`)+
+ ST(2,'كل خلية في الناتج')+LW('cell = Σ (pixel × filter number)',`حط الـ filter على الصورة، اضرب كل رقم في اللي فوقه، واجمع. بعدها حرّكه ${s} يمين، ولما الصف يخلص انزل ${s}.`)+SUBS(...R.flatMap((r,i)=>r.map((v,j)=>`(${i+1},${j+1}): ${winOf(M,i,j,k,s).map((a,n)=>fl[n]?`${par(a)}×${par(fl[n])}`:'').filter(Boolean).join(' + ')||'0'} = <b>${fmt(v)}</b>`)))+(fl.includes(0)?'<p class="sm mut">الخانات اللي قصادها 0 في الـ filter مش مكتوبة لأنها بصفر.</p>':'')+`<h3>Feature map</h3>`+mat(R)}
+const reluTxt=(M,Q)=>`<h3>ReLU</h3>`+LW('ReLU(z) = max(0, z)','كل سالب يبقى 0، والموجب زي ما هو.')+mat(Q,(i,j)=>M[i][j]<0)+'<p class="sm mut">الخانات الملونة كانت سالبة.</p>';
+function solvePool(M,f,s,ty){const R=poolM(M,f,s,ty);return`<h3>${ty=='max'?'Max':'Average'} pooling</h3>`+LW([`output = ${fr('N − F','S')} + 1`,ty=='max'?'cell = max of the window':`cell = ${fr('Σ window','F × F')}`],`قسّم الـ map مربعات <bdi dir="ltr">${f}×${f}</bdi>، كل مربع بيطلع رقم واحد.`)+SUBS(`output = ${fr(`${M.length} − ${f}`,s)} + 1 = ${R.length} &nbsp; → &nbsp; ${R.length} × ${R[0].length}`,...R.flatMap((r,i)=>r.map((v,j)=>{const w=winOf(M,i,j,f,s).map(x=>fmt(x));return`(${i+1},${j+1}): ${ty=='max'?`max(${w.join(', ')})`:`(${w.join(' + ')}) / ${w.length}`} = <b>${fmt(v)}</b>`})))+mat(R)}
+function solveSize({N,D,F:f,K,S,P,pf,ps}){const o=outN(N,f,S,P),par1=f*f*D+1;let s=ST(1,'حجم ناتج الـ CONV')+LW([CO,'depth = number of filters'])+SUBS(`output = ${fr(`${N} + 2×${P} − ${f}`,S)} + 1 = ${fr(N+2*P-f,S)} + 1 = ${o}`,`depth = ${K} &nbsp; → &nbsp; <b>${o} × ${o} × ${K}</b>`)+
+ ST(2,'عدد الـ parameters')+LW('params = (F × F × D<sub>in</sub> + 1) × number of filters','<bdi dir="ltr">D</bdi> عمق الـ input، والـ <bdi dir="ltr">+1</bdi> هي الـ bias بتاع كل filter.')+SUBS(`per filter = ${f}×${f}×${D} + 1 = ${par1}`,`params = ${par1} × ${K} = <b>${(par1*K).toLocaleString('en')}</b>`);
+ if(pf){const q=outN(o,pf,ps);s+=ST(3,'حجم ناتج الـ POOL')+LW([`output = ${fr('N − F','S')} + 1`,'depth stays the same , &nbsp; params = 0'],'N هنا هي مقاس ناتج الـ CONV، مش الصورة الأصلية.')+SUBS(`output = ${fr(`${o} − ${pf}`,ps)} + 1 = ${q} &nbsp; → &nbsp; <b>${q} × ${q} × ${K}</b>`,`pool params = <b>0</b>`)}return s}
 
 const css=v=>`var(--${v})`;
 // seeded random so pictures never change between openings
@@ -1173,6 +1223,108 @@ const PROB2=[
 {t:'Problem 4: CNN',q:'(a) Input 64×64×3. CONV: 20 filters of 5×5, stride 1, padding 0. POOL: 2×2, stride 2. Find both output volumes and the number of parameters. (b) Convolve the 4×4 image [1 0 2 1; 0 1 1 0; 2 1 0 1; 1 0 1 2] with the filter [1 0 −1; 0 1 0; −1 0 1] (stride 1, padding 0). (c) Apply ReLU, then 2×2 max pooling, to the result of (b).',s:()=>{const I=[[1,0,2,1],[0,1,1,0],[2,1,0,1],[1,0,1,2]],K=[[1,0,-1],[0,1,0],[-1,0,1]],R=conv(I,K).map(r=>r.map(v=>Math.max(0,v)));return'<h3>(a)</h3>'+solveSize({N:64,D:3,F:5,K:20,S:1,P:0,pf:2,ps:2})+'<h3>(b)</h3>'+solveConv(I,K)+'<h3>(c) ReLU ثم Max pooling</h3>'+mat(R)+solvePool(R,2,2,'max')}}
 ];
 
+// review tab: every law with the sign that tells you to use it
+const mSvg=(g,l,W=300,H=180)=>`<svg class="net mini" viewBox="0 0 ${W} ${H}" role="img" aria-label="${l}"><path d="M34 10V${H-28}H${W-8}" class="ax" fill="none"/>${g}</svg>`;
+const mDot=(x,y,c)=>`<circle cx="${x}" cy="${y}" r="5" style="fill:var(--${c})"/>`,mPath=(d,c,x='')=>`<path d="${d}" fill="none" style="stroke:var(--${c});stroke-width:2.5" ${x}/>`,mX=(x,y,c)=>mPath(`M${x-7} ${y-7}l14 14M${x+7} ${y-7}l-14 14`,c);
+const MINI={
+ line:()=>{const P=[[70,120],[110,112],[150,70],[195,78],[240,34]],Y=x=>140-(x-50)*.5;return mSvg(P.map(p=>`<line x1="${p[0]}" x2="${p[0]}" y1="${p[1]}" y2="${Y(p[0])}" class="ed bs" style="stroke-opacity:1"/>`).join('')+mPath(`M50 ${Y(50)}L270 ${Y(270)}`,'s1')+P.map(p=>mDot(...p,'s2')).join('')+dT(290,170,'x','m','end')+dT(16,20,'y','m'),'Points with a straight line')},
+ sig:()=>{let d='';for(let i=0;i<=50;i++){const z=-5+i*.2;d+=(i?'L':'M')+(44+i*4.6)+' '+(142-122*sig(z)).toFixed(1)}return mSvg(`<line x1="34" x2="290" y1="81" y2="81" class="ed bs" style="stroke-opacity:1"/>`+mPath(d,'s1')+[60,85,110].map(x=>mDot(x,142,'s2')).join('')+[200,230,260].map(x=>mDot(x,20,'s3')).join('')+dT(20,25,'1')+dT(20,86,'0.5')+dT(20,147,'0')+dT(290,170,'z','m','end'),'Sigmoid curve')},
+ km:()=>mSvg([[70,120],[90,100],[100,130]].map(p=>mDot(...p,'s1')).join('')+[[210,40],[230,60],[245,35]].map(p=>mDot(...p,'s2')).join('')+mX(87,117,'s1')+mX(228,45,'s2')+dT(118,112,'c₁','b','start')+dT(196,66,'c₂','b','end'),'Two clusters with their centroids'),
+ elbow:()=>mSvg(mPath('M55 18L100 98L145 126L200 134L265 139','s1')+[[55,18],[145,126],[200,134],[265,139]].map(p=>mDot(...p,'s1')).join('')+mDot(100,98,'s2')+dT(112,92,'elbow','b','start')+dT(290,170,'K','m','end')+dT(72,20,'WCSS','m','start'),'WCSS against K'),
+ cost:()=>mSvg(mPath('M45 30C80 130 150 138 280 141','s3')+mPath('M45 110C120 100 200 70 280 14','bad')+dT(190,132,'good α','b')+dT(178,60,'α too large','b')+dT(290,170,'iterations','m','end')+dT(20,20,'J','m'),'Cost against iterations'),
+ dend:()=>{const N=[...'ABCDE'];return dendro(hierRun(dmat([[1,4],[1,2],[0,4],[6,1],[7,0]]),N,'single').root,N)},
+ conv:()=>`<div class="cvg"><div><b>Image</b>${mat([[1,2,0,1],[0,1,3,2],[2,1,0,1],[1,0,2,1]],(i,j)=>i<3&&j<3)}</div><div><b>Filter</b>${mat([[1,0,-1],[1,0,-1],[1,0,-1]])}</div></div>`,
+ pool:()=>mat([[1,3,5,3],[6,2,0,8],[4,6,1,4],[2,8,0,3]],(i,j)=>(i<2)==(j<2)),
+ cm:()=>tbl(['','Predicted: Yes','Predicted: No'],[['<b>Actual: Yes</b>','TP','FN'],['<b>Actual: No</b>','FP','TN']]),
+ cm3:()=>tbl(['Actual \\ Predicted','A','B','C'],[['<b>A</b>','<b>5</b>',1,0],['<b>B</b>',2,'<b>4</b>',1],['<b>C</b>',0,1,'<b>6</b>']]),
+ net:()=>netSvg({i:[.5,1],W:[[.2,.4],[.3,.1]],bh:[.1,.1],V:[[.5,.6]],bo:[.2],t:[1],lr:.5}),
+ perc:()=>percSvg([0,-1,1]),neu:()=>SOL.d_neu(),gate:()=>gateSvg([-30,20,20]),lay:()=>laySvg([2,4,1])};
+const SG=fr('1','1 + e<sup>−z</sup>'),AM=fr('α','m');
+// [title, what you see, laws in the order you write them, note, drawing, wide]
+const SEEN=[
+ ['شبكة: دواير وأسهم عليها أوزان','inputs، وبعدهم دايرتين h، وبعدهم output جنبه target، و η.',['z<sub>h</sub> = Σ(w × x) + b₁ , &nbsp; h = 1/(1 + e<sup>−z</sup>)','z<sub>o</sub> = Σ(w × h) + b₂ , &nbsp; o = 1/(1 + e<sup>−z</sup>)','E = Σ ½(o − t)²','δ<sub>o</sub> = (o − t) × o × (1 − o)','w₅ … w₈: &nbsp; w = w − η × δ<sub>o</sub> × h','δ<sub>h</sub> = Σ(w<sub>old</sub> × δ<sub>o</sub>) × h × (1 − h)','w₁ … w₄: &nbsp; w = w − η × δ<sub>h</sub> × x'],'دي مسألة Backpropagation. اكتبهم بالترتيب ده. لو طالب w₅ و w₆ بس، اقف بعد السطر الخامس.','net',1],
+ ['دايرة واحدة، و<bdi dir="ltr">f(Net)</bdi> بتطلع 0 أو 1','<bdi dir="ltr">x₀ = 1</bdi> وأوزان <bdi dir="ltr">w₀, w₁, w₂</bdi>، ومعاها جدول فيه Target.',['Net = w₀x₀ + w₁x₁ + w₂x₂','y′ = f(Net)','if y′ ≠ y: &nbsp; w = w + η × (y − y′) × x'],'دي Perceptron. مفيش sigmoid ومفيش δ.','perc'],
+ ['دايرة واحدة وجواها g(z)','نفس الشكل، بس الـ activation هي sigmoid وفيه y و α.',['z = W₁x₁ + W₂x₂ + b , &nbsp; ŷ = 1/(1 + e<sup>−z</sup>)','L = ½(y − ŷ)²','δ = (ŷ − y) × ŷ × (1 − ŷ)','W = W − α × δ × x'],'دي Chain rule على neuron واحد.','neu'],
+ ['دايرة عليها +1 وأوزان كبيرة زي <bdi dir="ltr">20</bdi> و<bdi dir="ltr">−30</bdi>','وطالب الناتج عند 00 و01 و10 و11، أو اسم البوابة.',['h = g(w₀ + w₁x₁ + w₂x₂)','z ≥ 10 → 1 , &nbsp; z ≤ −10 → 0'],'دي Logic gate. <bdi dir="ltr">−30, 20, 20</bdi> هي AND، و<bdi dir="ltr">−10, 20, 20</bdi> هي OR.','gate'],
+ ['طبقات دواير من غير أرقام','وطالب حجم مصفوفة الأوزان.',['Θ⁽ʲ⁾ size = s<sub>j+1</sub> × (s<sub>j</sub> + 1)'],'s هي عدد الدواير في الطبقة، والـ <bdi dir="ltr">+1</bdi> للـ bias. هنا <bdi dir="ltr">Θ⁽¹⁾</bdi> حجمها <bdi dir="ltr">4 × 3</bdi>.','lay'],
+ ['نقط حوالين خط مستقيم','y رقم مستمر زي سعر أو مرتب.',['ŷ = θ₀ + θ₁x','e = ŷ − y','J = Σe² / 2m',`θ₀ = θ₀ − ${AM} Σe`,`θ₁ = θ₁ − ${AM} Σ(e × x)`],'دي Linear regression.','line'],
+ ['منحنى S بين 0 و1','نقط <bdi dir="ltr">y</bdi> بتاعتها 0 أو 1 بس.',['z = θ₀ + θ₁x₁ + θ₂x₂',`h = ${SG}`,'cost = −ln(h) &nbsp; or &nbsp; −ln(1 − h)','J = Σcost / m',`θⱼ = θⱼ − ${AM} Σ((h − y) × xⱼ)`],'دي Logistic regression. <bdi dir="ltr">h ≥ 0.5</bdi> يبقى class 1.','sig'],
+ ['منحنى J مع الـ iterations','وبيسألك الـ α كويسة ولا لأ.',['J decreases every iteration → α is good','J increases → decrease α','J decreases very slowly → increase α'],'مفيش حساب هنا، بتقرا الرسمة بس.','cost'],
+ ['مجموعات نقط ومعاها علامة ✕','الـ ✕ هي الـ centroid.',['d = √((x − cₓ)² + (y − c<sub>y</sub>)²)','new c = (Σx/n , Σy/n)','WCSS = Σ d²'],'دي K-means.','km'],
+ ['منحنى WCSS مع K','بينزل بسرعة وبعدين يهدى.',['best K = the elbow'],'خد النقطة اللي بعدها النزول بقى قليل، مش أقل نقطة.','elbow'],
+ ['شجرة دمج (Dendrogram)','حروف تحت، ووصلات على ارتفاعات.',['height of a link = merge distance','number of clusters = lines crossed by the cut'],'لو طالب ترسمها: ابدأ بأقل مسافة في الجدول، وبعدها <bdi dir="ltr">single = min</bdi> أو <bdi dir="ltr">complete = max</bdi>.','dend'],
+ ['جدول Actual و Predicted (2×2)','اقرا العناوين الأول، الترتيب ممكن يتقلب.',['Accuracy = (TP + TN) / Total','Precision = TP / (TP + FP)','Recall = TP / (TP + FN)','F1 = 2PR / (P + R)'],'','cm'],
+ ['جدول Actual و Predicted (3×3 أو أكبر)','أكتر من كلاسين.',['Accuracy = Σ diagonal / Total','P = diagonal / column sum','R = diagonal / row sum','F1 = 2PR / (P + R)','Macro-F1 = Σ F1 / number of classes'],'العمود للـ Precision والصف للـ Recall، لما الصفوف تبقى Actual.','cm3'],
+ ['مصفوفة صورة ومصفوفة filter','الـ filter أصغر وأرقامه غالبًا <bdi dir="ltr">1</bdi> و<bdi dir="ltr">0</bdi> و<bdi dir="ltr">−1</bdi>.',['output = (N + 2P − F)/S + 1','cell = Σ(pixel × filter)'],'دي Convolution. الملون هو أول مكان للـ filter.','conv'],
+ ['مصفوفة متقسمة مربعات 2×2','مكتوب max pooling أو average pooling، ومفيش filter.',['output = (N − F)/S + 1','max: the largest number , &nbsp; average: sum / 4'],'لو مكتوب ReLU قبلها، خلي السالب 0 الأول.','pool']];
+const ASK=[
+ ['أعمدة أرقام + عمود Class + نقطة جديدة + K','KNN','Euclidean أو Manhattan'],['أعمدة T / F أو كلمات + عمود Class + نقطة جديدة','KNN','Hamming'],['x و y أرقام + معادلتين خط، من غير α','أحسن خط','J لكل خط، والأقل هو الأحسن'],['x و y أرقام + θ + α','Gradient descent (Linear)','ŷ = θ₀ + θ₁x'],['y كلها 0 و 1 + θ + α','Gradient descent (Logistic)','z، وبعدها sigmoid'],['θ جاهزة + شخص جديد، ومكتوب probability أو logistic','توقع Logistic','z، وبعدها h، وبعدها قارن بـ 0.5'],['Target كلها 0 و 1 (أو 1 و<bdi dir="ltr">−1</bdi>) + <bdi dir="ltr">f(Net)</bdi> + η','Perceptron','Net = Σwx'],['نقط من غير Class + initial centroids','K-means','المسافة لكل centroid'],['نقط متوزعة على clusters + كلمة silhouette','Silhouette','a، وبعدها b، وبعدها s'],['نقط + كلمة single linkage أو complete linkage','Hierarchical','جدول المسافات'],['<bdi dir="ltr">Input 32×32×3</bdi>، وعدد الـ filters، و stride، و pad','حجم وparameters','<bdi dir="ltr">(N + 2P − F)/S + 1</bdi>']];
+// [lecture, name, [title, when to write it, laws, symbols]]
+const LAWS=[
+[2,'KNN والتقييم',[
+ ['Euclidean distance','مكتوب Euclidean، أو KNN من غير ما يحدد نوع المسافة، والأعمدة أرقام.',['d = √( Σ (xᵢ − yᵢ)² )'],'اطرح كل عمود، ربّع، اجمع، وخد الجذر.'],
+ ['Manhattan distance','مكتوب Manhattan.',['d = Σ |xᵢ − yᵢ|'],'اطرح، شيل السالب، واجمع.'],
+ ['Minkowski distance','مكتوب Minkowski ومعاها q.',['d = ( Σ |xᵢ − yᵢ|<sup>q</sup> )<sup>1/q</sup>'],'<bdi dir="ltr">q = 1</bdi> هي Manhattan، و<bdi dir="ltr">q = 2</bdi> هي Euclidean.'],
+ ['Hamming distance','الأعمدة كلمات أو T / F، مش أرقام.',['same → 0 , &nbsp; different → 1','d = number of different columns'],''],
+ ['Min-Max scaling','مكتوب normalize أو scaling، أو عمود بالآلاف جنب عمود صغير.',[`X<sub>s</sub> = ${fr('X − Min','Max − Min')}`],'الـ Min والـ Max من عمود الـ training. الناتج بين 0 و1.'],
+ ['Accuracy','<bdi dir="ltr">What fraction is classified correctly?</bdi>',[`Accuracy = ${fr('TP + TN','Total')}`],'ينفع لما الكلاسات متوازنة.'],
+ ['Precision','<bdi dir="ltr">Out of all predicted positive…</bdi> أو الـ FP هو الأخطر (spam).',[`Precision = ${fr('TP','TP + FP')}`],''],
+ ['Recall','<bdi dir="ltr">Out of all actual positive…</bdi> أو الـ FN هو الأخطر (مرض).',[`Recall = ${fr('TP','TP + FN')}`],''],
+ ['F1','مكتوب F1 أو harmonic mean، أو معاك P و R جاهزين.',[`F1 = ${fr('2 × P × R','P + R')}`],''],
+ ['Macro-F1','أكتر من كلاسين ومكتوب macro.',[`Macro-F1 = ${fr('F1<sub>A</sub> + F1<sub>B</sub> + F1<sub>C</sub>','3')}`],'احسب F1 لكل كلاس الأول.']]],
+[5,'Linear Regression',[
+ ['Hypothesis','مكتوب predict أو hypothesis، ومعاك θ₀ و θ₁.',['ŷ = h(x) = θ₀ + θ₁x','ŷ = θ₀ + θ₁x₁ + θ₂x₂ + … &nbsp; (many features)'],'θ₀ هي الـ intercept، و θ₁ هي الـ slope.'],
+ ['Cost function','مكتوب cost أو J أو MSE، أو <bdi dir="ltr">which line fits better</bdi>.',['e = ŷ − y',`J = ${fr('1','2m')} Σe²`],'m عدد الصفوف. أقل J هو الأحسن.'],
+ ['Gradient descent update','مكتوب perform one iteration أو update θ، ومعاك α.',[`θ₀ = θ₀ − ${AM} Σe`,`θ₁ = θ₁ − ${AM} Σ(e × x)`,`θⱼ = θⱼ − ${AM} Σ(e × xⱼ) &nbsp; (many features)`],'القسمة هنا على m، وفي J على 2m.'],
+ ['القانون العام للتحديث','بيدّيك المشتقة جاهزة، أو بيسأل θ هتزيد ولا تقل.',[`θⱼ = θⱼ − α × ${fr('∂J','∂θⱼ')}`],'slope موجب: θ تقل. slope سالب: θ تزيد.'],
+ ['Matrix form','مكتوب matrix، أو بيسأل عن حجم الناتج.',['h = X θ','[a × b] × [b × c] = [a × c]'],'زوّد عمود كله 1 في X عشان <bdi dir="ltr">x₀ = 1</bdi>.'],
+ ['عدد الـ θ','n features، كام parameter؟',['number of θ = n + 1'],'الزيادة هي θ₀.'],
+ ['عدد التحديثات في الـ epoch','بيدّيك N مثال و batch size.',['Batch = 1','SGD = N','Mini-batch = N / batch size'],'']]],
+[6,'Logistic Regression',[
+ ['z','أول خطوة في أي مسألة logistic.',['z = θ₀ + θ₁x₁ + θ₂x₂'],''],
+ ['Sigmoid','مكتوب probability أو logistic أو sigmoid.',[`h = g(z) = ${SG}`],'<bdi dir="ltr">z = 0</bdi> يعني <bdi dir="ltr">h = 0.5</bdi>.'],
+ ['قرار الكلاس','مكتوب predict the class.',['h ≥ 0.5 (z ≥ 0) → 1','h &lt; 0.5 (z &lt; 0) → 0'],''],
+ ['احتمال الكلاس التاني','معاك <bdi dir="ltr">P(y = 1)</bdi> وعايز <bdi dir="ltr">P(y = 0)</bdi>.',['P(y = 0) = 1 − h'],''],
+ ['Decision boundary','مكتوب decision boundary أو ارسم الحد.',['θ₀ + θ₁x₁ + θ₂x₂ = 0'],'حط <bdi dir="ltr">x₁ = 0</bdi> وهات x₂، وبعدها العكس، ووصّل النقطتين.'],
+ ['Log-loss','مكتوب cost أو log-loss أو cross-entropy، و y بـ 0 و 1.',['y = 1: &nbsp; cost = −ln(h)','y = 0: &nbsp; cost = −ln(1 − h)',`J = ${fr('Σ cost','m')}`,`J = −${fr('1','m')} Σ[ y ln h + (1 − y) ln(1 − h) ]`],'السطر الأخير هو نفس التلاتة اللي قبله. القسمة على m، والزرار ln.'],
+ ['Gradient descent update','مكتوب perform one iteration، و y بـ 0 و 1.',[`θⱼ = θⱼ − ${AM} Σ((h − y) × xⱼ)`],'نفس قانون الـ linear، بس h طالعة من الـ sigmoid.'],
+ ['One-vs-all','أكتر من كلاسين مع logistic.',['classifiers = number of classes','prediction = class with the largest h'],'']]],
+[8,'Clustering',[
+ ['أقرب centroid','K-means، خطوة assignment.',['d = √((x − cₓ)² + (y − c<sub>y</sub>)²)'],'كل نقطة تروح للـ centroid اللي d بتاعته أقل.'],
+ ['Centroid جديد','K-means، خطوة update أو new centroids.',[`c = ( ${fr('Σx','n')} , ${fr('Σy','n')} )`],'n عدد نقط الـ cluster ده بس.'],
+ ['WCSS','مكتوب WCSS أو inertia أو WSSE أو elbow.',['WCSS = Σ (distance to its centroid)²'],'من غير جذر.'],
+ ['Silhouette','مكتوب silhouette.',['a = mean distance inside its cluster','b = mean distance to the nearest other cluster',`s = ${fr('b − a','max(a, b)')}`],'قريبة من 1 كويسة، 0 على الحدود، سالبة غالبًا في cluster غلط.'],
+ ['Single linkage','مكتوب single linkage.',['d(AB, C) = min( d(A, C) , d(B, C) )'],'ادمج أقل رقم في الجدول، وبعدها حدّث بالـ min.'],
+ ['Complete linkage','مكتوب complete linkage.',['d(AB, C) = max( d(A, C) , d(B, C) )'],'برضه ادمج أقل رقم، بس حدّث بالـ max.'],
+ ['Average linkage','مكتوب average linkage.',['d = mean of all the distances between the two groups'],''],
+ ['Squared Euclidean','مكتوب squared، أو <bdi dir="ltr">more weight to outliers</bdi>.',['d = Σ (a − b)²'],''],
+ ['Normalized Euclidean','بيدّيك الـ variance لكل بُعد.',[`d = √( Σ ${fr('(a − b)²','σ²')} )`],''],
+ ['Chebychev','مكتوب Chebychev.',['d = max |a − b|'],'أكبر فرق بس، من غير جمع.']]],
+[9,'Neural Networks',[
+ ['ناتج الـ neuron','أي دايرة داخل عليها أسهم.',['z = Σ (w × input) + b','output = f(z)'],''],
+ ['Activation functions','مكتوب اسم واحدة منهم.',[`Sigmoid = ${SG}`,`Tanh = ${fr('e<sup>z</sup> − e<sup>−z</sup>','e<sup>z</sup> + e<sup>−z</sup>')}`,'ReLU = max(0, z)'],'Sigmoid بين 0 و1، و Tanh بين <bdi dir="ltr">−1</bdi> و1.'],
+ ['Perceptron','مكتوب perceptron أو <bdi dir="ltr">f(Net)</bdi>، ومعاك η.',['Net = w₀ + w₁x₁ + w₂x₂','y′ = f(Net)','w = w + η × (y − y′) × x'],'حدّث لو <bdi dir="ltr">y′ ≠ y</bdi> بس. وبص <bdi dir="ltr">f(0)</bdi> بكام.'],
+ ['Error','مكتوب total error أو loss في الشبكة.',['E = Σ ½ (o − t)²'],'لو 2 outputs، اجمع الاتنين.'],
+ ['δ للـ output','أول خطوة في الـ backward.',['δ<sub>o</sub> = (o − t) × o × (1 − o)'],'الجزء <bdi dir="ltr">o(1 − o)</bdi> عشان الـ activation هي sigmoid.'],
+ ['δ للـ hidden','عايز تحدّث w₁ لـ w₄.',['δ<sub>h</sub> = Σ (w × δ<sub>o</sub>) × h × (1 − h)','δ<sub>h1</sub> = (w₅δ<sub>o1</sub> + w₇δ<sub>o2</sub>) × h₁(1 − h₁)','δ<sub>h2</sub> = (w₆δ<sub>o1</sub> + w₈δ<sub>o2</sub>) × h₂(1 − h₂)'],'بالأوزان القديمة. لو output واحد، شيل الجزء بتاع o₂.'],
+ ['تحديث الوزن','مكتوب update the weights.',['∂E/∂w = δ (to) × output (from)','w = w − η × δ × output (from)'],'δ من الدايرة اللي السهم رايح لها، والـ output من اللي طالع منها.'],
+ ['حجم Θ','بيدّيك عدد الـ units في كل layer.',['Θ⁽ʲ⁾ = s<sub>j+1</sub> × (s<sub>j</sub> + 1)'],'']]],
+[10,'CNN',[
+ ['حجم ناتج الـ CONV','مكتوب filter و stride و pad، وطالب output size.',[`output = ${fr('N + 2P − F','S')} + 1`,'depth = number of filters'],'N الصورة، F الـ filter، P الـ padding، S الـ stride.'],
+ ['عدد الـ parameters','مكتوب number of parameters أو weights.',['params = (F × F × D<sub>in</sub> + 1) × filters'],'D عمق اللي داخل: 3 للصورة الملونة، أو عدد الـ filters اللي قبله.'],
+ ['حجم ناتج الـ POOL','مكتوب pooling وطالب output size.',[`output = ${fr('N − F','S')} + 1`,'depth stays the same , &nbsp; params = 0'],''],
+ ['خلية الـ convolution','معاك صورة و filter بالأرقام.',['cell = Σ (pixel × filter number)'],''],
+ ['ReLU','مكتوب ReLU على مصفوفة.',['ReLU(z) = max(0, z)'],''],
+ ['Max و Average pooling','معاك feature map وطالب pooling.',['max = largest number in the window','average = sum of the window / count'],''],
+ ['Flatten','طالب طول الـ vector الداخل على الـ fully connected.',['length = width × height × depth'],''],
+ ['Padding يحافظ على المقاس','مكتوب keep the same size، و <bdi dir="ltr">S = 1</bdi>.',[`P = ${fr('F − 1','2')}`],'<bdi dir="ltr">F = 3</bdi> يبقى <bdi dir="ltr">P = 1</bdi>، و<bdi dir="ltr">F = 5</bdi> يبقى <bdi dir="ltr">P = 2</bdi>.']]]];
+function lawsPage(){const card=(t,see,l,n,dr='',w='')=>`<div class="card lawc ${w}"><h3>${t}</h3><p class="see"><b>لما تشوف:</b> ${see}</p>${dr}<div class="law"><b class="lh">اكتب</b>${F(...l)}${n?`<p class="sm">${n}</p>`:''}</div></div>`;
+ $('#lawseen').innerHTML=SEEN.map(s=>card(s[0],s[1],s[2],s[3],MINI[s[4]](),s[5]?'wide':'')).join('');
+ $('#lawask').innerHTML=ASK.map(r=>`<tr>${r.map((c,i)=>`<td>${i==1?`<b>${c}</b>`:c}</td>`).join('')}</tr>`).join('');
+ $('#lawall').innerHTML=LAWS.map(([n,t,L])=>`<h2 id="law${n}">قوانين محاضرة ${n}: ${t}</h2><div class="g2">${L.map(l=>card(...l)).join('')}</div>`).join('');
+ $('#lawnav').innerHTML=[['lawh1','الرسومات'],['lawh2','شكل السؤال'],...LAWS.map(l=>['law'+l[0],'محاضرة '+l[0]]),['lawh3','كلمات السؤال']].map(b=>`<button class="btn" data-j="${b[0]}">${b[1]}</button>`).join('');
+ $$('#lawnav button').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.j).scrollIntoView({behavior:'smooth'}))}
+
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('ml125-'+k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem('ml125-'+k,JSON.stringify(v))}catch(_){}}};
 const VIEWS=[['start','ابدأ هنا'],['lec1','محاضرة 1'],['lec2','محاضرة 2'],['lec5','محاضرة 5'],['lec6','محاضرة 6'],['lec8','محاضرة 8'],['lec9','محاضرة 9'],['lec10','محاضرة 10'],['sheets','الشيتات'],['train','درّب نفسك'],['bank','بنك الأسئلة'],['exam','الامتحان'],['sum','المراجعة']];
 const tabs=$('#tabs');tabs.innerHTML=VIEWS.map(v=>`<button role="tab" data-v="${v[0]}">${v[1]}</button>`).join('');
@@ -1193,16 +1345,16 @@ const SOL={
  lecor:()=>'<p class="lt">f(Net) = 1 if Net &gt; 0, else 0. η = 1, w₀ = w₁ = w₂ = 0.</p>'+solvePerc({x:GX,y:GATE.OR,w:[0,0,0],eta:1,ge:false}),
  lecnn:()=>solveNN(NNX,{hidden:true}),
  d_s4q1:()=>percSvg([0,-1,1]),d_perc:()=>percSvg([0,0,0]),d_s4q2:()=>netSvg(S4Q2),d_neu:()=>neuSvg([['1',null],['x₁',2],['x₂',3]],[['b',1],['W₁',.5],['W₂',-.4]],{bot:'g(z)',out:'ŷ'}),
- lecpool:()=>{const M=[[-1,3,8,-4],[-2,9,6,5],[3,-7,-5,2],[1,4,-7,8]],R=M.map(r=>r.map(v=>Math.max(0,v)));return'<p><b>Feature map</b></p>'+mat(M)+'<p><b>بعد ReLU</b></p>'+mat(R)+'<p><b>Max pooling <bdi dir="ltr">2×2</bdi> و<bdi dir="ltr">stride 2</bdi></b></p>'+solvePool(R,2,2,'max')},
+ lecpool:()=>{const M=[[-1,3,8,-4],[-2,9,6,5],[3,-7,-5,2],[1,4,-7,8]],R=M.map(r=>r.map(v=>Math.max(0,v)));return'<p><b>Feature map</b></p>'+mat(M)+reluTxt(M,R)+solvePool(R,2,2,'max')},
  s2q3:()=>solvePred([-6,.05,.04],[70,100],['not overweight (0)','overweight (1)']),
  s2q4:()=>solveLogit({x:[[1,1],[2,1],[3,4],[4,3]],y:[0,0,1,1],th:[0,0,0],a:.5,iters:2,finalJ:1})+'<p>الـ cost بتقل كل مرة، يبقى الـ gradient descent ماشي صح.</p>',
- s2q4n:()=>{let t=[0,0,0];const X=design([[1,1],[2,1],[3,4],[4,3]]);for(let i=0;i<2;i++)t=lgStep(X,[0,0,1,1],t,.5).nt;return F(`z = θ₀ + θ₁x₁ + θ₂x₂ = 0`,`<b>${fmt(t[0])} + ${fmt(t[1])}x₁ + ${fmt(t[2])}x₂ = 0</b>`)+'<h3>العميل الجديد <bdi dir="ltr">(3, 2)</bdi></h3>'+solvePred(t.map(v=>+v.toFixed(4)),[3,2],['default (0)','repaid (1)'])},
+ s2q4n:()=>{let t=[0,0,0];const X=design([[1,1],[2,1],[3,4],[4,3]]);for(let i=0;i<2;i++)t=lgStep(X,[0,0,1,1],t,.5).nt;return LW('decision boundary: &nbsp; z = θ₀ + θ₁x₁ + θ₂x₂ = 0')+SUBS(`<b>${fmt(t[0])} + ${fmt(t[1])}x₁ + ${fmt(t[2])}x₂ = 0</b>`)+'<h3>العميل الجديد <bdi dir="ltr">(3, 2)</bdi></h3>'+solvePred(t.map(v=>+v.toFixed(4)),[3,2],['default (0)','repaid (1)'])},
  s3q1:()=>solveKM({P:[[1,2],[2,1],[2,3],[3,2],[6,5],[7,7],[8,6],[4,4]],N:['P1','P2','P3','P4','P5','P6','P7','P8'],C:[[1,2],[2,3]]}),
- s3q2a:()=>{const D=dmat(SQ,mh);return'<h3>جدول Manhattan</h3>'+dmT([...'ABCDEF'],D)+'<h3>Clustering I</h3>'+solveSil(D,[1,1,1,2,2,2],[...'ABCDEF'])},
+ s3q2a:()=>{const D=dmat(SQ,mh);return'<h3>جدول Manhattan</h3>'+pairs(SQ,[...'ABCDEF'],'manhattan')+dmT([...'ABCDEF'],D)+'<h3 class="it lt">Clustering I</h3>'+solveSil(D,[1,1,1,2,2,2],[...'ABCDEF'])},
  s3q2b:()=>solveSil(dmat(SQ,mh),[1,1,2,2,2,2],[...'ABCDEF']),
  s3q3:()=>solveWCSS(SPEND),
  s3q4c:()=>solveHier({P:SH,N:[...'ABCDEF'],link:'complete'}),s3q4s:()=>solveHier({P:SH,N:[...'ABCDEF'],link:'single',show:false}),
- s4q1:()=>solvePerc({x:[[-1,1],[-1,-1],[0,0],[1,0]],y:[1,1,0,0],w:[0,-1,1],eta:1,ge:false})+'<h3>التوقع لـ <bdi dir="ltr">[1, 1]</bdi></h3>'+F('Net = 0×1 + (−2)×1 + 0×1 = −2 ≤ 0 → <b>class 0</b>'),
+ s4q1:()=>solvePerc({x:[[-1,1],[-1,-1],[0,0],[1,0]],y:[1,1,0,0],w:[0,-1,1],eta:1,ge:false})+'<h3>التوقع لـ <bdi dir="ltr">[1, 1]</bdi></h3>'+LW(['Net = w₀x₀ + w₁x₁ + w₂x₂','y′ = 1 if Net &gt; 0 , else 0'])+SUBS('Net = 0×1 + (−2)×1 + 0×1 = −2 ≤ 0 → <b>class 0</b>'),
  s4q2:()=>solveNN(S4Q2),
  s4q3:()=>solveSize({N:128,D:3,F:5,K:32,S:1,P:2,pf:2,ps:2}),
  s4q4a:()=>solveConv([[1,2,1,0,0],[0,1,0,0,1],[1,2,2,1,1],[0,0,1,1,0],[0,1,0,0,1]],[[1,0,-1],[1,0,-1],[1,0,-1]]),
@@ -1225,6 +1377,7 @@ $$('[data-rows]').forEach(e=>{const t=document.createElement('div');t.innerHTML=
 $$('[data-solve]').forEach(e=>e.innerHTML=SOL[e.dataset.solve]());
 fitViz($('#fitviz'));knnViz($('#knnviz'));normViz($('#normviz'));cmViz($('#cmviz'));lineViz($('#lineviz'));gdViz($('#gdviz'));crGame($('#crgame'));
 logViz($('#logviz'));lossViz($('#lossviz'));kmViz($('#kmviz'));elbowViz($('#elbow'));hierViz($('#hierviz'));actViz($('#actviz'));gateViz($('#gateviz'));nnViz($('#nnviz'));convViz($('#convviz'));sizeViz($('#sizeviz'));poolViz($('#poolviz'));
+lawsPage();
 // practice generators
 const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),until=(f,ok)=>{let v,i=0;do v=f();while(!ok(v)&&++i<500);return v};
 const dt=(cols,rows)=>tbl(cols,rows);
@@ -1233,7 +1386,7 @@ const GEN={
   return{q:`Classify (x₁, x₂) = (${g.q}) using <b>${g.m}</b> distance and <b>K = ${g.k}</b>.`+dt(['x₁','x₂','Class'],g.rows.map(r=>[...r.x,r.c])),in:[['Nearest distance',g.S[0].d],['Class (A / B)',vote(g.S,g.k).win]],s:solveKNN({rows:g.rows,q:g.q,ks:[g.k],metric:g.m,cols:['x₁','x₂']})}}],
  ham:['Hamming KNN',()=>{const g=until(()=>{const rows=Array.from({length:5},()=>({x:[0,0,0,0].map(()=>'TF'[R(0,1)]),c:['Yes','No'][R(0,1)]})),q=[0,0,0,0].map(()=>'TF'[R(0,1)]),S=distances(rows,q,'hamming').sort((a,b)=>a.d-b.d);return{rows,q,S}},g=>g.S[2].d<g.S[3].d&&new Set(g.rows.map(r=>r.c)).size>1);
   return{q:`Using <b>Hamming</b> distance and <b>3-NN</b>, classify X = (${g.q.join(', ')}).`+dt(['f₁','f₂','f₃','f₄','Class'],g.rows.map(r=>[...r.x,r.c])),in:[['Smallest distance',g.S[0].d],['Class (Yes / No)',vote(g.S,3).win]],s:solveKNN({rows:g.rows,q:g.q,ks:[3],metric:'hamming',cols:['f₁','f₂','f₃','f₄']})}}],
- mm:['Normalization',()=>{const c=until(()=>Array.from({length:5},()=>R(2,40)*5),c=>new Set(c).size==5),mn=Math.min(...c),mx=Math.max(...c),v=until(()=>R(mn,mx),v=>v>mn&&v<mx);return{q:`Training values: ${c.join(', ')}. Apply min-max scaling to the new value <b>${v}</b>.`,in:[['Scaled value',(v-mn)/(mx-mn)]],s:F(`Min = ${mn} , Max = ${mx}`,`X = ${fr(`${v} − ${mn}`,`${mx} − ${mn}`)} = ${fr(v-mn,mx-mn)} = <b>${fmt((v-mn)/(mx-mn))}</b>`)}}],
+ mm:['Normalization',()=>{const c=until(()=>Array.from({length:5},()=>R(2,40)*5),c=>new Set(c).size==5),mn=Math.min(...c),mx=Math.max(...c),v=until(()=>R(mn,mx),v=>v>mn&&v<mx);return{q:`Training values: ${c.join(', ')}. Apply min-max scaling to the new value <b>${v}</b>.`,in:[['Scaled value',(v-mn)/(mx-mn)]],s:ST(1,'هات أصغر وأكبر رقم')+F(`Min = ${mn} , Max = ${mx}`)+ST(2,'طبّق القانون')+LW(`X<sub>s</sub> = ${fr('X − Min','Max − Min')}`,'الـ Min والـ Max من الـ training values بس.')+SUBS(`X<sub>s</sub> = ${fr(`${v} − ${mn}`,`${mx} − ${mn}`)} = ${fr(v-mn,mx-mn)} = <b>${fmt((v-mn)/(mx-mn))}</b>`)}}],
  cm:['Confusion matrix',()=>{const a={TP:R(5,60),FP:R(2,30),FN:R(2,30),TN:R(10,90)},c=cmCalc(a),flip=R(0,1);return{q:'Yes is the positive class. Calculate the four metrics.'+(flip?tbl(['','Predicted: No','Predicted: Yes'],[['<b>Actual: No</b>',a.TN,a.FP],['<b>Actual: Yes</b>',a.FN,a.TP]]):tbl(['','Predicted: Yes','Predicted: No'],[['<b>Actual: Yes</b>',a.TP,a.FN],['<b>Actual: No</b>',a.FP,a.TN]])),in:[['Accuracy',c.A],['Precision',c.P],['Recall',c.R],['F1',c.F]],s:solveCM(a)}}],
  mac:['Macro-F1',()=>{const M=[0,1,2].map(i=>[0,1,2].map(j=>i==j?R(3,9):R(0,3))),m=macro(M),N=['A','B','C'];return{q:'Rows = actual, columns = predicted. Find the accuracy, precision and recall of class A, and the macro-F1.'+dt(['','A','B','C'],M.map((r,i)=>[`<b>${N[i]}</b>`,...r])),in:[['Accuracy',m.acc],['Precision A',m.per[0].P],['Recall A',m.per[0].R],['Macro-F1',m.mf]],s:solveMacro(M,N)}}],
  cost:['أحسن خط',()=>{const g=until(()=>{const x=[1,2,3,4],a=R(-3,4),b=R(1,4)*(R(0,1)?1:-1),y=x.map(v=>a+b*v+R(-1,1)),L=[[a+R(-1,1),b],[a,b+[-1,1][R(0,1)]]];if(R(0,1))L.reverse();return{x,y,L,J:L.map(t=>gdStep(design(x),y,t,0).J)}},g=>g.J[0]!=g.J[1]),ln=t=>`y = ${fmt(t[0])} ${t[1]<0?'−':'+'} ${Math.abs(t[1])}x`;return{q:`Which line fits better? Line 1: <b>${ln(g.L[0])}</b> , Line 2: <b>${ln(g.L[1])}</b>. Use J = (1/2m) Σe².`+dt(['x','y'],g.x.map((v,i)=>[v,fmt(g.y[i])])),in:[['J of Line 1',g.J[0]],['J of Line 2',g.J[1]],['Best line (1 / 2)',g.J[0]<g.J[1]?1:2]],s:solveCost(g.x,g.y,g.L[0],'Line 1')+solveCost(g.x,g.y,g.L[1],'Line 2')+`<p>الأحسن هو Line ${g.J[0]<g.J[1]?1:2} لأن J بتاعته أقل.</p>`}}],
@@ -1246,7 +1399,7 @@ Object.assign(GEN,{
  logd:['GD لـ Logistic',()=>{const g=until(()=>({x:[0,1,2].map(()=>[R(0,3),R(0,3)]),y:[0,1,2].map(()=>R(0,1))}),g=>sum(g.y)>0&&sum(g.y)<3&&new Set(g.x.map(String)).size==3),th=[[0,0,0],[0,1,1],[0,1,0]][R(0,2)],a=[.1,.5][R(0,1)],s=lgStep(design(g.x),g.y,th,a);return{q:`Logistic regression with θ = (${th}), <b>α = ${a}</b>. Compute the log-loss and perform one iteration.`+dt(['x₁','x₂','y'],g.x.map((r,i)=>[...r,g.y[i]])),in:[['J',s.J],['new θ₀',s.nt[0]],['new θ₁',s.nt[1]],['new θ₂',s.nt[2]]],s:solveLogit({x:g.x,y:g.y,th,a,finalJ:1})}},6],
  km:['K-means',()=>{const N=['A','B','C','D','E'],g=until(()=>{const P=N.map(()=>[R(1,10),R(1,10)]),C=[P[0],P[1]];return{P,C,r:kmRun(P,C,1)[0]}},g=>new Set(g.P.map(String)).size==5&&g.r.D.every(d=>Math.abs(d[0]-d[1])>.05)&&g.r.l.filter(v=>!v).length>1&&g.r.l.filter(v=>v).length>1);return{q:'Apply <b>one iteration</b> of K-means with K = 2 (Euclidean). Initial centroids: c₁ = A, c₂ = B. Find the new centroids.'+dt(['Point','X','Y'],g.P.map((p,i)=>[N[i],...p])),in:[['c₁ x',g.r.nc[0][0]],['c₁ y',g.r.nc[0][1]],['c₂ x',g.r.nc[1][0]],['c₂ y',g.r.nc[1][1]]],s:solveKM({P:g.P,N,C:g.C,iters:1,w:false})}},8],
  wc:['WCSS',()=>{const a=until(()=>[0,1,2].map(()=>R(1,9)),v=>new Set(v).size==3).sort((x,y)=>x-y),b=until(()=>[0,1,2].map(()=>R(14,25)),v=>new Set(v).size==3).sort((x,y)=>x-y),w=sum([a,b].map(g=>sum(g.map(v=>(v-mean(g))**2))));return{q:`K = 2 gave the clusters {${a.join(', ')}} and {${b.join(', ')}}. Compute both centroids and the WCSS.`,in:[['Centroid 1',mean(a)],['Centroid 2',mean(b)],['WCSS',w]],s:solveWCSS([[a,b]])}},8],
- sil:['Silhouette',()=>{const N=['A','B','C','D','E'],l=[1,1,1,2,2],g=until(()=>{const P=[0,1,2].map(()=>[R(1,4),R(1,4)]).concat([0,1].map(()=>[R(5,9),R(4,9)]));return{P,D:dmat(P,mh)}},g=>new Set(g.P.map(String)).size==5),r=silRun(g.D,l)[0];return{q:'Clusters: C₁ = {A, B, C}, C₂ = {D, E}. Using <b>Manhattan</b> distance, find the silhouette of point <b>A</b>.'+dt(['Point','X','Y'],g.P.map((p,i)=>[N[i],...p])),in:[['a(A)',r.a],['b(A)',r.b],['s(A)',r.s]],s:'<h3>جدول Manhattan</h3>'+dmT(N,g.D)+solveSil(g.D,l,N)+'<p>المطلوب صف A بس. الباقي للتدريب.</p>'}},8],
+ sil:['Silhouette',()=>{const N=['A','B','C','D','E'],l=[1,1,1,2,2],g=until(()=>{const P=[0,1,2].map(()=>[R(1,4),R(1,4)]).concat([0,1].map(()=>[R(5,9),R(4,9)]));return{P,D:dmat(P,mh)}},g=>new Set(g.P.map(String)).size==5),r=silRun(g.D,l)[0];return{q:'Clusters: C₁ = {A, B, C}, C₂ = {D, E}. Using <b>Manhattan</b> distance, find the silhouette of point <b>A</b>.'+dt(['Point','X','Y'],g.P.map((p,i)=>[N[i],...p])),in:[['a(A)',r.a],['b(A)',r.b],['s(A)',r.s]],s:'<h3>جدول Manhattan</h3>'+pairs(g.P,N,'manhattan')+dmT(N,g.D)+solveSil(g.D,l,N)+'<p>المطلوب صف A بس. الباقي للتدريب.</p>'}},8],
  hier:['Hierarchical',()=>{const N=['A','B','C','D'],link=['single','complete'][R(0,1)],g=until(()=>{const P=N.map(()=>[R(0,9),R(0,9)]),D=dmat(P);return{P,D}},g=>gap(g.D.flatMap((r,i)=>r.slice(i+1)))),r=hierRun(g.D,N,link).steps;return{q:`Perform agglomerative clustering with <b>${link} linkage</b> (Euclidean). Give the height of each merge.`+dt(['Point','X','Y'],g.P.map((p,i)=>[N[i],...p])),in:[['Merge 1',r[0].h],['Merge 2',r[1].h],['Merge 3',r[2].h]],s:solveHier({P:g.P,N,link})}},8],
  perc:['Perceptron',()=>{const g=until(()=>{const x=[0,1,2,3].map(()=>[R(-2,2),R(-2,2)]),y=x.map(()=>R(0,1)),w=[0,R(-1,1),R(-1,1)];return{x,y,w,r:percRun({x,y,w,eta:1,ge:false})}},g=>new Set(g.x.map(String)).size==4&&new Set(g.y).size==2&&g.r.ok&&g.r.E.length>1&&g.r.E.length<5);return{q:`Train a perceptron until convergence. η = 1, w = (${g.w.map(v=>fmt(v)).join(', ')}), f(Net) = 1 if Net &gt; 0, else 0. Process the rows in order.`+percSvg(g.w)+dt(['x₁','x₂','Target'],g.x.map((r,i)=>[...r.map(v=>fmt(v)),g.y[i]])),in:[['w₀',g.r.w[0]],['w₁',g.r.w[1]],['w₂',g.r.w[2]]],s:solvePerc({x:g.x,y:g.y,w:g.w,eta:1,ge:false})}},9],
  nn:['Backpropagation',()=>{const v=()=>R(2,16)/20,q={i:[R(1,9)/10,R(1,9)/10],W:[[v(),v()],[v(),v()]],bh:[.35,.35],V:[[v(),v()]],bo:[.6],t:[[.01,.99][R(0,1)]],lr:.5},r=nnRun(q);return{q:'Given the neural network shown in the drawing, with <b>sigmoid</b> activation in the hidden and output layers: find h₁, h₂ and the output, then use backpropagation to update w₅ and w₆.'+netSvg(q),in:[['h₁',r.h[0]],['h₂',r.h[1]],['output',r.o[0]],['new w₅',r.nV[0][0]],['new w₆',r.nV[0][1]]],s:solveNN(q)}},9],
@@ -1254,7 +1407,7 @@ Object.assign(GEN,{
  nn2:['Backprop: 2 outputs',()=>{const v=()=>R(2,16)/20,g=until(()=>{const q={i:[R(5,15)/10,R(5,15)/10],W:[[v(),v()],[v(),v()]],bh:[.35,.35],V:[[v(),v()],[v(),v()]],bo:[.6,.6],t:[.01,.99],lr:.5,nm:'i'};return{q,r:nnRun(q)}},g=>g.r.nW.every((w,j)=>w.every((x,k)=>Math.abs(x-g.q.W[j][k])>.002))&&g.r.nV.every((w,j)=>w.every((x,k)=>Math.abs(x-g.q.V[j][k])>.002))),{q,r}=g;return{q:'Given the neural network shown in the drawing, with <b>sigmoid</b> activation in the hidden and output layers: find o₁, o₂ and the total error E = Σ ½(o − t)², then use backpropagation to update <b>all the weights</b> w₁ to w₈. Use the old weights for the hidden deltas. <b>Write 4 decimals.</b>'+netSvg(q),in:[['o₁',r.o[0],1],['o₂',r.o[1],1],['E',sum(r.E),1],...r.nV.flat().map((x,i)=>['new w'+SB[5+i],x,1]),...r.nW.flat().map((x,i)=>['new w'+SB[1+i],x,1])],s:solveNN(q,{hidden:true})}},9],
  size:['حجم الـ CNN',()=>{const g=until(()=>({N:[28,32,64,128,224][R(0,4)],D:[1,3][R(0,1)],F:[3,5,7][R(0,2)],K:[6,10,16,32,64][R(0,4)],S:R(1,2),P:R(0,3),pf:2,ps:2}),g=>(g.N+2*g.P-g.F)%g.S==0&&outN(g.N,g.F,g.S,g.P)%2==0),o=outN(g.N,g.F,g.S,g.P);return{q:`Input ${g.N}×${g.N}×${g.D}. CONV: ${g.K} filters of ${g.F}×${g.F}, stride ${g.S}, padding ${g.P}. Then POOL: 2×2, stride 2.`,in:[['CONV width',o],['CONV depth',g.K],['CONV params',(g.F*g.F*g.D+1)*g.K],['POOL width',o/2]],s:solveSize(g)}},10],
  conv:['Convolution',()=>{const I=[0,1,2,3].map(()=>[0,1,2,3].map(()=>R(0,3))),K=[0,1,2].map(()=>[0,1,2].map(()=>R(-1,1))),r=conv(I,K);return{q:`Convolve (padding 0, stride 1).<div class="cvg"><div><b>Image</b>${mat(I)}</div><div><b>Filter</b>${mat(K)}</div></div>`,in:[['(1,1)',r[0][0]],['(1,2)',r[0][1]],['(2,1)',r[1][0]],['(2,2)',r[1][1]]],s:solveConv(I,K)}},10],
- pool:['ReLU + Pooling',()=>{const M=[0,1,2,3].map(()=>[0,1,2,3].map(()=>R(-6,9))),ty=['max','avg'][R(0,1)],Q=M.map(r=>r.map(v=>Math.max(0,v))),r=poolM(Q,2,2,ty);return{q:`Apply <b>ReLU</b>, then <b>${ty=='max'?'max':'average'} pooling</b> (2×2, stride 2).`+mat(M),in:[['(1,1)',r[0][0]],['(1,2)',r[0][1]],['(2,1)',r[1][0]],['(2,2)',r[1][1]]],s:'<p><b>بعد ReLU</b></p>'+mat(Q)+solvePool(Q,2,2,ty)}},10]});
+ pool:['ReLU + Pooling',()=>{const M=[0,1,2,3].map(()=>[0,1,2,3].map(()=>R(-6,9))),ty=['max','avg'][R(0,1)],Q=M.map(r=>r.map(v=>Math.max(0,v))),r=poolM(Q,2,2,ty);return{q:`Apply <b>ReLU</b>, then <b>${ty=='max'?'max':'average'} pooling</b> (2×2, stride 2).`+mat(M),in:[['(1,1)',r[0][0]],['(1,2)',r[0][1]],['(2,1)',r[1][0]],['(2,2)',r[1][1]]],s:reluTxt(M,Q)+solvePool(Q,2,2,ty)}},10]});
 const near=(v,ans,strict)=>{if(typeof ans=='string')return v.trim().toLowerCase()==ans.toLowerCase();let t=v.trim().replace('−','-').replace(',','.'),n;const m=t.match(/^(-?[\d.]+)\s*\/\s*([\d.]+)$/);n=m?m[1]/m[2]:t===''?NaN:+t;const d=(t.split('.')[1]||'').length,tol=m?.0006:Math.max(.0006,d>=2?.51*10**-d:0);return Math.abs(n-ans)<=(strict?.0006:Math.min(tol,.0051))};
 let streak=store.get('streak',{});
 function gen(k){$$('#gens button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==k));const p=GEN[k][1]();$('#gen').innerHTML=`<div class="card"><div class="lt">${p.q}</div><div class="row lt">${p.in.map((f,i)=>`<label>${f[0]} <input type="text" data-i="${i}" autocomplete="off"></label>`).join('')}</div><div class="row"><button class="btn p ch">صحح</button><button class="btn nx">مسألة جديدة</button><span class="st" aria-live="polite"></span></div><details><summary>الحل الكامل</summary><div class="in">${p.s}</div></details></div><p class="sm mut">اكتب رقمين عشريين على الأقل (أو كسر زي <bdi dir="ltr">7/9</bdi>). التحديثات بتاعة <bdi dir="ltr">θ</bdi> اكتبها بـ 4 أرقام.</p>`;
